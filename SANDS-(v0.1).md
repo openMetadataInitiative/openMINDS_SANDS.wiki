@@ -17,13 +17,13 @@
 | property | is | expects | max # |
 | :--- | :--- | :--- | :--- |
 | `performedBy` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
-| `anatomicalEntity` | req | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
+| `anatomicalEntity` | req | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | N? |
 | `criteriaType` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
-| `inspiredBy` | req | `https\://schema.ebrains.eu/openminds/FileInstance` | 1 |
-| `annotationFile` | req | `https\://schema.ebrains.eu/sands/AnnotationFile` | 1 |
+| `inspiredBy` | req | `https\://schema.ebrains.eu/openminds/FileInstance` | N |
+| `annotationFile` | req | `https\://schema.ebrains.eu/sands/AnnotationFile` | N |
 | `criteria` | req | `https\://schema.ebrains.eu/openminds/Protocol` | 1 |
 | `nativeCoordinateSpace` | req | `https\://schema.ebrains.eu/sands/CoordinateSpace` | 1 |
-| `navigationRules` | req | `https\://schema.ebrains.eu/sands/NavigationRules` | 1 |
+| `navigationRules` | req | `https\://schema.ebrains.eu/sands/NavigationRules` | N |
 * feedback LZ:
   * delete `performedBy`
   * discuss linkage between `annotation` and `anatomicalEntity`
