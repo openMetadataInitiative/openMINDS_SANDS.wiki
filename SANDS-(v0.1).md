@@ -6,7 +6,7 @@
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotationToEntity <a name="annotationToEntity"></a>
 
-### $id: https\://schema.ebrains.eu/sands/core/brainatlas <a name="brainatlas"></a>
+### $id: https\://schema.ebrains.eu/sands/core/brainatlas <a name="brainAtlas"></a>
 
 ### $id: https\://schema.ebrains.eu/sands/core/coordinateSpace <a name="coordinateSpace"></a>
 
@@ -30,4 +30,4 @@
 
 ### $id: https\://schema.ebrains.eu/sands/options/axes <a name="axes"></a>
 
-### $id: https\://schema.ebrains.eu/sands/options/indexingParameters <a name="indexingparameters"></a>
+### $id: https\://schema.ebrains.eu/sands/options/indexingParameters <a name="indexingParameters"></a>
