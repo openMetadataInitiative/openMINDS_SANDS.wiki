@@ -1,48 +1,44 @@
 ## SANDS/CORE
 
 ### $id: https\://schema.ebrains.eu/sands/core/anatomicalEntity.schema.json <a name="anatomicalEntity"></a>
-| property          | expects                                             | is   | max # |
-|:------------------|:----------------------------------------------------|:-----|:------|
-| `laterality`      | `https\://schema.ebrains.eu/controlledterm`         | opt  | 2     |
-| `nameOfLocation`  | free text (string)                                  | req  | 1     |
-| `parentStructure` | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | opt  | 1     |
-| `performedBy`     | `https\://schema.ebrains.eu/controlledterm`         | req  | 1     |
-| `source`          | `https\://schema.ebrains.eu/controlledterm`         | req  | 1     |
-
-**`laterality`** || optional || expects: `https\://schema.ebrains.eu/controlledterm` [max: 2]  
-**`nameOfLocation`** || required || expects: free text (string) [max: 1]  
-**`parentStructure`** || optional || expects: `https\://schema.ebrains.eu/sands/AnatomicalEntity` [max: 1]  
-**`performedBy`** || required || expects: `https\://schema.ebrains.eu/controlledterm` [max: 1]  
-**`source`** || required || expects: `https\://schema.ebrains.eu/controlledterm` (string) [max: 1]  
-
-| property          | is   | expects                                              | max # |
-|:------------------|:-----|:-----------------------------------------------------|:------|
-| `laterality`      | opt  | `https\://schema.ebrains.eu/controlledterm`  | 2 |
-| `nameOfLocation`  | req  | free text (string)                     | 1 |
+| property | is | expects | max # |
+| :--- | :--- | :--- | :--- |
+| `laterality` | opt  | `https\://schema.ebrains.eu/controlledterm` | 2 |
+| `nameOfLocation` | req  | string (free text) | 1 |
 | `parentStructure` | opt  | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
-| `performedBy`     | req  | `https\://schema.ebrains.eu/controlledterm`  | 1 |
-| `source`          | req  | `https\://schema.ebrains.eu/controlledterm`  | 1 |
-
-
-| property          | is   | expects                                              |
-|:------------------|:-----|:-----------------------------------------------------|
-| `laterality`      | opt  | `https\://schema.ebrains.eu/controlledterm` <sup>[max: 2]</sup> |
-| `nameOfLocation`  | req  | free text (string) [max: 1]                          |
-| `parentStructure` | opt  | `https\://schema.ebrains.eu/sands/AnatomicalEntity` [max: 1] |
-| `performedBy`     | req  | `https\://schema.ebrains.eu/controlledterm` [max: 1] |
-| `source`          | req  | `https\://schema.ebrains.eu/controlledterm` [max: 1] |
+| `performedBy` | req  | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `source` | req  | `https\://schema.ebrains.eu/controlledterm` | 1 |
+* Feedback LZ: 
+  * delete `performedBy`
+  * make `source` optional and change **expects** to `https\://schema.ebrains.eu/sands/brainAtlas`
+  * note: `parentStructure` has to have the same source (would be required if this is mirrors the terminology of an atlas)
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotation.schema.json <a name="annotation"></a>
-| property                | expects                                                  | is   | max # |
-|:------------------------|:---------------------------------------------------------|:-----|:------|
-| `performedBy`           | `https\://schema.ebrains.eu/controlledterm`              | req  | 1     |
-| `anatomicalEntity`      | `https\://schema.ebrains.eu/sands/AnatomicalEntity`      | req  | 1     |
-| `criteriaType`          | `https\://schema.ebrains.eu/controlledterm`              | req  | 1     |
-| `inspiredBy`            | `https\://schema.ebrains.eu/openminds/FileInstance`      | req  | 1     |
-| `annotationFile`        | `https\://schema.ebrains.eu/sands/AnnotationFile`        | req  | 1     |
-| `criteria`              | `https\://schema.ebrains.eu/openminds/ProtocolExecution` | req  | 1     |
-| `nativeCoordinateSpace` | `https\://schema.ebrains.eu/sands/CoordinateSpace`       | req  | 1     |
-| `navigationRules`       | `https\://schema.ebrains.eu/sands/NavigationRules`       | req  | 1     |
+| property | is | expects | max # |
+| :--- | :--- | :--- | :--- |
+| `performedBy` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `anatomicalEntity` | req | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
+| `criteriaType` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `inspiredBy` | req | `https\://schema.ebrains.eu/openminds/FileInstance` | 1 |
+| `annotationFile` | req | `https\://schema.ebrains.eu/sands/AnnotationFile` | 1 |
+| `criteria` | req | `https\://schema.ebrains.eu/openminds/Protocol` | 1 |
+| `nativeCoordinateSpace` | req | `https\://schema.ebrains.eu/sands/CoordinateSpace` | 1 |
+| `navigationRules` | req | `https\://schema.ebrains.eu/sands/NavigationRules` | 1 |
+* feedback LZ:
+  * delete `performedBy`
+  * discuss linkage between `annotation` and `anatomicalEntity`
+    * should be `annotation` -> `annotationToEntity` -> `anatomicalEntity`
+    * why? because in principle there are three cases:
+      * atlas annotation is linked to its anatomical entity / terminology term used in that atlas
+      * user-defined annotation is linked to an anatomical entity of a defined atlas
+      * user-defined annotation is linked to a user-defined anatomical entity
+    * But do we need a full `annotationToEntity` schema or could this be defined in specific links? e.g.:
+      * definingTerm: link between user-defined annotation and user-defined entity OR atlas annotation and atlas entity
+      * relatedAtlasTerm: link between user-defined annotation and atlas entity
+  * `criteria` and and `criteriaType` should be grouped? e.g.,:
+      * criteria-schema with properties: criteriaType, protocol(execution)??
+  * delete `nativeCoordinateSpace` (or explain why this is needed)
+    * comes back to: is an annotation always connected to at least one annotationFile?      
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotationToEntity.schema.json <a name="annotationToEntity"></a>
 
