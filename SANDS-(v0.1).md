@@ -17,7 +17,7 @@
 
 | property          | is   | expects                                              |
 |:------------------|:-----|:-----------------------------------------------------|
-| `laterality`      | opt  | `https\://schema.ebrains.eu/controlledterm` [max: 2] |
+| `laterality`      | opt  | `https\://schema.ebrains.eu/controlledterm` <sup>[max: 2]</sup> |
 | `nameOfLocation`  | req  | free text (string) [max: 1]                          |
 | `parentStructure` | opt  | `https\://schema.ebrains.eu/sands/AnatomicalEntity` [max: 1] |
 | `performedBy`     | req  | `https\://schema.ebrains.eu/controlledterm` [max: 1] |
