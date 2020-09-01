@@ -15,6 +15,15 @@
 **`performedBy`** || required || expects: `https\://schema.ebrains.eu/controlledterm` [max: 1]  
 **`source`** || required || expects: `https\://schema.ebrains.eu/controlledterm` (string) [max: 1]  
 
+| property          | is   | expects                                              | max # |
+|:------------------|:-----|:-----------------------------------------------------|:------|
+| `laterality`      | opt  | `https\://schema.ebrains.eu/controlledterm`  | 2 |
+| `nameOfLocation`  | req  | free text (string)                     | 1 |
+| `parentStructure` | opt  | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
+| `performedBy`     | req  | `https\://schema.ebrains.eu/controlledterm`  | 1 |
+| `source`          | req  | `https\://schema.ebrains.eu/controlledterm`  | 1 |
+
+
 | property          | is   | expects                                              |
 |:------------------|:-----|:-----------------------------------------------------|
 | `laterality`      | opt  | `https\://schema.ebrains.eu/controlledterm` <sup>[max: 2]</sup> |
