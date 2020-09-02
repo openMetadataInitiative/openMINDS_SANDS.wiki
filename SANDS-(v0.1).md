@@ -16,14 +16,14 @@
 ### $id: https\://schema.ebrains.eu/sands/core/annotation.schema.json <a name="annotation"></a>
 | property | is | expects | max # |
 | :--- | :--- | :--- | :--- |
-| `performedBy` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
 | `anatomicalEntity` | req | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | N? |
-| `criteriaType` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
-| `inspiredBy` | req | `https\://schema.ebrains.eu/openminds/FileInstance` | N |
 | `annotationFile` | req | `https\://schema.ebrains.eu/sands/AnnotationFile` | N |
 | `criteria` | req | `https\://schema.ebrains.eu/openminds/Protocol` | 1 |
-| `nativeCoordinateSpace` | req | `https\://schema.ebrains.eu/sands/CoordinateSpace` | 1 |
+| `criteriaType` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `inspiredBy` | req | `https\://schema.ebrains.eu/openminds/FileInstance` | N |
 | `navigationRules` | req | `https\://schema.ebrains.eu/sands/NavigationRules` | N |
+| `nativeCoordinateSpace` | req | `https\://schema.ebrains.eu/sands/CoordinateSpace` | 1 |
+| `performedBy` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
 * feedback LZ:
   * delete `performedBy`
   * discuss linkage between `annotation` and `anatomicalEntity`
