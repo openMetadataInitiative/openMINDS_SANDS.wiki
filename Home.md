@@ -7,3 +7,5 @@ SANDS is an acronym for Spatial Anchoring of Neuroscience Data Structures and co
 The development of these schemata is a cooperation between the development teams of the interactive atlas viewer, the spatial search, the Knowledge Graph and the EBRAINS Data curation team.
 
 The goal of this collection of schemata is to enable the registration of data points into the HBP atlases (hosted on EBRAINS). SANDS acts as an extension to openMINDS, which handles the modelling of the metadata.
+
+NOTE: SANDS is still in developement and not yet implemented and used. 
