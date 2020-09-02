@@ -74,7 +74,7 @@
 | property | is | expects | max # |
 | :--- | :--- | :--- | :--- |
 | `alias` | req | string (free text) | 1 |
-| `axes` | opt | `https\://schema.ebrains.eu/sands/Axes` | 1 |
+| `axes` | req | `https\://schema.ebrains.eu/sands/Axes` | 1 |
 | `defaultImages` | opt | `https\://schema.ebrains.eu/openminds/FileInstance` | N |
 | `fullName` | req | string (free text) | 1 |
 | `relatedOntology` | opt | string (IRI) | 1 |
@@ -116,10 +116,29 @@
 ## SANDS/ELEMENTS
 
 ### $id: https\://schema.ebrains.eu/sands/elements/annotationFile.schema.json <a name="annotationFile"></a>
+| property | is | expects | max # |
+| :--- | :--- | :--- | :--- |
+| `annotationFile` | req | `https\://schema.ebrains.eu/openminds/FileInstance` | 1 |
+| `internalFileIdentifier` | req | string (free text) | 1 |
+* feedback LZ:
+  * rename property or schema `annotationFile`
 
 ### $id: https\://schema.ebrains.eu/sands/elements/coordinates.schema.json <a name="coordinates"></a>
+| property | is | expects | max # |
+| :--- | :--- | :--- | :--- |
+| `coordinates` | req | number | 3 |
+| `coordinateSpace` | req | `https\://schema.ebrains.eu/sands/CoordinateSpace` | 1 |
+* feedback LZ:
+  * add a `definedIn` ?
 
 ### $id: https\://schema.ebrains.eu/sands/elements/image.schema.json <a name="image"></a>
+| property | is | expects | max # |
+| :--- | :--- | :--- | :--- |
+| `axes` | req | `https\://schema.ebrains.eu/sands/Axes` | 1 |
+| `spacing` | req | `https\://schema.ebrains.eu/sands/Spacing` | 1 |
+| `definedIn` | opt | `https\://schema.ebrains.eu/openminds/FileInstance` | 1 |
+* feedback LZ:
+  * what is in `spacing` ? not defined yet
 
 ***
 
