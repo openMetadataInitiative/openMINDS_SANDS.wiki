@@ -3,11 +3,11 @@
 ### $id: https\://schema.ebrains.eu/sands/core/anatomicalEntity.schema.json <a name="anatomicalEntity"></a>
 | property | is | expects | max # |
 | :--- | :--- | :--- | :--- |
-| `laterality` | opt  | `https\://schema.ebrains.eu/controlledterm` | 2 |
-| `nameOfLocation` | req  | string (free text) | 1 |
-| `parentStructure` | opt  | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
-| `performedBy` | req  | `https\://schema.ebrains.eu/controlledterm` | 1 |
-| `source` | req  | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `laterality` | opt | `https\://schema.ebrains.eu/controlledterm` | 2 |
+| `nameOfLocation` | req | string (free text) | 1 |
+| `parentStructure` | opt | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
+| `performedBy` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `source` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
 * Feedback LZ: 
   * delete `performedBy`
   * make `source` optional and change **expects** to `https\://schema.ebrains.eu/sands/brainAtlas`
@@ -43,12 +43,24 @@
 ### $id: https\://schema.ebrains.eu/sands/core/annotationToEntity.schema.json <a name="annotationToEntity"></a>
 | property | is | expects | max # |
 | :--- | :--- | :--- | :--- |
-| `anatomicalEntity` | req  | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
-| `annotation` | req  | `https\://schema.ebrains.eu/sands/Annotation` | 1 |
-| `performedBy` | req  | `https\://schema.ebrains.eu/controlledterm` | 1 |
-| `verifiable` | req  | boolean | 1 |
+| `anatomicalEntity` | req | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
+| `annotation` | req | `https\://schema.ebrains.eu/sands/Annotation` | 1 |
+| `performedBy` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `verifiable` | req | boolean | 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/brainatlas.schema.json <a name="brainAtlas"></a>
+| property | is | expects | max # |
+| :--- | :--- | :--- | :--- |
+| `alias` | req | string (free text) | 1 |
+| `annotationSet` | req | `https\://schema.ebrains.eu/sands/Annotation` | N |
+| `coordinateSpace` | req | `https\://schema.ebrains.eu/sands/CoordinateSpace` | 1 |
+| `fullName` | req | string (free text) | 1 |
+| `referenceDataset` | opt | `https\://schema.ebrains.eu/openminds/DatasetVersion` | 1 |
+| `relatedOntology` | opt | string (IRI) | 1 |
+| `releaseDate` | req | string (date) | 1 |
+| `supportedByEBRAINS` | req | boolean | 1 |
+| `terminology` | req | `https\://schema.ebrains.eu/sands/Terminology` | N |
+| `version` | req | string (free text) | 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/coordinateSpace.schema.json <a name="coordinateSpace"></a>
 
