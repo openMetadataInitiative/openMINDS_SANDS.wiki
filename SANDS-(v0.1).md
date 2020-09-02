@@ -12,6 +12,7 @@
   * delete `performedBy`
   * make `source` optional and change **expects** to `https\://schema.ebrains.eu/sands/brainAtlas`
   * note: `parentStructure` has to have the same source (would be required if this is mirrors the terminology of an atlas)
+  * I think source should be either linked to `brainAtlas` or `terminology`
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotation.schema.json <a name="annotation"></a>
 | property | is | expects | max # |
@@ -47,6 +48,10 @@
 | `annotation` | req | `https\://schema.ebrains.eu/sands/Annotation` | 1 |
 | `performedBy` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
 | `verifiable` | req | boolean | 1 |
+* feedback LZ:
+  * the `verifiable` property only makes sense to me between user-defined annotations to atlas defined entities
+  * even then its not really `verifiable` but just the confirmation/judgment of the curator that needs to be captured here
+  * can this be solved differently?
 
 ### $id: https\://schema.ebrains.eu/sands/core/brainatlas.schema.json <a name="brainAtlas"></a>
 | property | is | expects | max # |
@@ -61,6 +66,9 @@
 | `supportedByEBRAINS` | req | boolean | 1 |
 | `terminology` | req | `https\://schema.ebrains.eu/sands/Terminology` | N |
 | `version` | req | string (free text) | 1 |
+* feedback LZ:
+  * should `terminology` be schema or just a property (see below)
+  * is the `referenceDataset` not implicitly given by the files of `annotationSet`/`terminology`/`coordinateSpace`?
 
 ### $id: https\://schema.ebrains.eu/sands/core/coordinateSpace.schema.json <a name="coordinateSpace"></a>
 | property | is | expects | max # |
@@ -82,6 +90,9 @@
 | `confidence` | req | number | 1 |
 | `performedBy` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
 | `relationType` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
+* feedback LZ:
+  * this should only be used between entities from different sources
+  * I'm not sure if confidence should be a number...
 
 ### $id: https\://schema.ebrains.eu/sands/core/terminology.schema.json <a name="terminology"></a>
 | property | is | expects | max # |
