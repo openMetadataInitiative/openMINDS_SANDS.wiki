@@ -75,6 +75,13 @@
 | `version` | req | string (free text) | 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/entityToEntity.schema.json <a name="entityToEntity"></a>
+| property | is | expects | max # |
+| :--- | :--- | :--- | :--- |
+| `anatomicalEntityObject` | req | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
+| `anatomicalEntitySubject` | req | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
+| `confidence` | req | number | 1 |
+| `performedBy` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `relationType` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/terminology.schema.json <a name="terminology"></a>
 
