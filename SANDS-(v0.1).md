@@ -41,6 +41,12 @@
     * comes back to: is an annotation always connected to at least one annotationFile?      
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotationToEntity.schema.json <a name="annotationToEntity"></a>
+| property | is | expects | max # |
+| :--- | :--- | :--- | :--- |
+| `anatomicalEntity` | req  | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
+| `annotation` | req  | `https\://schema.ebrains.eu/sands/Annotation` | 1 |
+| `performedBy` | req  | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `verifiable` | req  | boolean | 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/brainatlas.schema.json <a name="brainAtlas"></a>
 
