@@ -126,7 +126,7 @@
 ### $id: https\://schema.ebrains.eu/sands/elements/coordinates.schema.json <a name="coordinates"></a>
 | property | is | expects | max # |
 | :--- | :--- | :--- | :--- |
-| `coordinates` | req | number | 3 |
+| `coordinates` | req | array (3; number) | 1 |
 | `coordinateSpace` | req | `https\://schema.ebrains.eu/sands/CoordinateSpace` | 1 |
 * feedback LZ:
   * add a `definedIn` ?
@@ -145,5 +145,21 @@
 ## SANDS/OPTIONS
 
 ### $id: https\://schema.ebrains.eu/sands/options/axes.schema.json <a name="axes"></a>
+| property | is | expects | max # |
+| :--- | :--- | :--- | :--- |
+| `origin` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `units` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `directions` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `anatomicalLables` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `indexingParameters` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
+* feedback LZ:
+  * `origin` and `directions` should be an array of numbers no?
+  * if `anatomicalLables` is the semantic version of `directions` do we also need one for `origin`?
 
 ### $id: https\://schema.ebrains.eu/sands/options/indexingParameters.schema.json <a name="indexingParameters"></a>
+| property | is | expects | max # |
+| :--- | :--- | :--- | :--- |
+| `units` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
+| `axesMin` | req | array (3, number) | 1 |
+| `axesMax` | req | array (3, number) | 1 |
+| `steps` | req | array (3, number) | 1 |
