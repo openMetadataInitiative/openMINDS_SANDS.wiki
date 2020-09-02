@@ -84,6 +84,21 @@
 | `relationType` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/terminology.schema.json <a name="terminology"></a>
+| property | is | expects | max # |
+| :--- | :--- | :--- | :--- |
+| `alias` | req | string (free text) | 1 |
+| `anatomicalDefinitions` | req | `https\://schema.ebrains.eu/sands/AnatomicalDefinition` | N |
+| `definedIn` | req | `https\://schema.ebrains.eu/openminds/FileInstance` | N |
+| `fullName` | req | string (free text) | 1 |
+| `relatedOntology` | opt | string (IRI) | 1 |
+| `releaseDate` | req | string (date) | 1 |
+| `supportedByEBRAINS` | req | boolean | 1 |
+| `version` | req | string (free text) | 1 |
+* feedback LZ:
+  * replace `anatomicalDefinitions` wiht `anatomicalEntities`
+  * can a terminology have versions that are independent of the atlas version?
+    * yes -> keep the element and use it to group the corresponding entities
+    * no -> delete scheman, keep it only as property of brainAtlas and directly connect to the corresponding entities
 
 ***
 
