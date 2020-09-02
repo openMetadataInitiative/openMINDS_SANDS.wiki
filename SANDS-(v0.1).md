@@ -63,6 +63,16 @@
 | `version` | req | string (free text) | 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/coordinateSpace.schema.json <a name="coordinateSpace"></a>
+| property | is | expects | max # |
+| :--- | :--- | :--- | :--- |
+| `alias` | req | string (free text) | 1 |
+| `axes` | opt | `https\://schema.ebrains.eu/sands/Axes` | 1 |
+| `defaultImages` | opt | `https\://schema.ebrains.eu/openminds/FileInstance` | N |
+| `fullName` | req | string (free text) | 1 |
+| `relatedOntology` | opt | string (IRI) | 1 |
+| `releaseDate` | req | string (date) | 1 |
+| `supportedByEBRAINS` | req | boolean | 1 |
+| `version` | req | string (free text) | 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/entityToEntity.schema.json <a name="entityToEntity"></a>
 
