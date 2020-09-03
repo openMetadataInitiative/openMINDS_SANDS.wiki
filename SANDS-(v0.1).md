@@ -85,16 +85,12 @@
 | :--- | :--- | :--- | :--- |
 | `annotationFile` | req | `https\://schema.ebrains.eu/openminds/FileInstance` | 1 |
 | `internalFileIdentifier` | req | string (free text) | 1 |
-* feedback LZ:
-  * rename property or schema `annotationFile`
 
 ### $id: https\://schema.ebrains.eu/sands/elements/coordinates.schema.json <a name="coordinates"></a>
 | property | is | expects | max # |
 | :--- | :--- | :--- | :--- |
 | `coordinates` | req | array (3; number) | 1 |
 | `coordinateSpace` | req | `https\://schema.ebrains.eu/sands/CoordinateSpace` | 1 |
-* feedback LZ:
-  * add a `definedIn` ?
 
 ### $id: https\://schema.ebrains.eu/sands/elements/image.schema.json <a name="image"></a>
 | property | is | expects | max # |
@@ -102,8 +98,6 @@
 | `axes` | req | `https\://schema.ebrains.eu/sands/Axes` | 1 |
 | `spacing` | req | `https\://schema.ebrains.eu/sands/Spacing` | 1 |
 | `definedIn` | opt | `https\://schema.ebrains.eu/openminds/FileInstance` | 1 |
-* feedback LZ:
-  * what is in `spacing` ? not defined yet
 
 ***
 
@@ -117,14 +111,11 @@
 | `directions` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
 | `anatomicalLables` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
 | `indexingParameters` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
-* feedback LZ:
-  * `origin` and `directions` should be an array of numbers no?
-  * if `anatomicalLables` is the semantic version of `directions` do we also need one for `origin`?
 
 ### $id: https\://schema.ebrains.eu/sands/options/indexingParameters.schema.json <a name="indexingParameters"></a>
 | property | is | expects | max # |
 | :--- | :--- | :--- | :--- |
 | `units` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
-| `axesMin` | req | array (3, number) | 1 |
-| `axesMax` | req | array (3, number) | 1 |
-| `steps` | req | array (3, number) | 1 |
+| `axesMin` | req | array (number) | 3 |
+| `axesMax` | req | array (number) | 3 |
+| `steps` | req | array (number) | 3 |
