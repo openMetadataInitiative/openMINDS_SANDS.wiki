@@ -8,11 +8,6 @@
 | `parentStructure` | opt | `https\://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
 | `performedBy` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
 | `source` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
-* Feedback LZ: 
-  * delete `performedBy`
-  * make `source` optional and change **expects** to `https\://schema.ebrains.eu/sands/brainAtlas`
-  * note: `parentStructure` has to have the same source (would be required if this is mirrors the terminology of an atlas)
-  * I think source should be either linked to `brainAtlas` or `terminology`
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotation.schema.json <a name="annotation"></a>
 | property | is | expects | max # |
@@ -25,21 +20,6 @@
 | `navigationRules` | req | `https\://schema.ebrains.eu/sands/NavigationRules` | N |
 | `nativeCoordinateSpace` | req | `https\://schema.ebrains.eu/sands/CoordinateSpace` | 1 |
 | `performedBy` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
-* feedback LZ:
-  * delete `performedBy`
-  * discuss linkage between `annotation` and `anatomicalEntity`
-    * should be `annotation` -> `annotationToEntity` -> `anatomicalEntity`
-    * why? because in principle there are three cases:
-      * atlas annotation is linked to its anatomical entity / terminology term used in that atlas
-      * user-defined annotation is linked to an anatomical entity of a defined atlas
-      * user-defined annotation is linked to a user-defined anatomical entity
-    * But do we need a full `annotationToEntity` schema or could this be defined in specific links? e.g.:
-      * definingTerm: link between user-defined annotation and user-defined entity OR atlas annotation and atlas entity
-      * relatedAtlasTerm: link between user-defined annotation and atlas entity
-  * `criteria` and and `criteriaType` should be grouped? e.g.,:
-      * criteria-schema with properties: criteriaType, protocol(execution)??
-  * delete `nativeCoordinateSpace` (or explain why this is needed)
-    * comes back to: is an annotation always connected to at least one annotationFile?      
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotationToEntity.schema.json <a name="annotationToEntity"></a>
 | property | is | expects | max # |
@@ -48,10 +28,6 @@
 | `annotation` | req | `https\://schema.ebrains.eu/sands/Annotation` | 1 |
 | `performedBy` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
 | `verifiable` | req | boolean | 1 |
-* feedback LZ:
-  * the `verifiable` property only makes sense to me between user-defined annotations to atlas defined entities
-  * even then its not really `verifiable` but just the confirmation/judgment of the curator that needs to be captured here
-  * can this be solved differently?
 
 ### $id: https\://schema.ebrains.eu/sands/core/brainatlas.schema.json <a name="brainAtlas"></a>
 | property | is | expects | max # |
@@ -66,9 +42,6 @@
 | `supportedByEBRAINS` | req | boolean | 1 |
 | `terminology` | req | `https\://schema.ebrains.eu/sands/Terminology` | N |
 | `version` | req | string (free text) | 1 |
-* feedback LZ:
-  * should `terminology` be schema or just a property (see below)
-  * is the `referenceDataset` not implicitly given by the files of `annotationSet`/`terminology`/`coordinateSpace`?
 
 ### $id: https\://schema.ebrains.eu/sands/core/coordinateSpace.schema.json <a name="coordinateSpace"></a>
 | property | is | expects | max # |
@@ -90,9 +63,6 @@
 | `confidence` | req | number | 1 |
 | `performedBy` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
 | `relationType` | req | `https\://schema.ebrains.eu/controlledterm` | 1 |
-* feedback LZ:
-  * this should only be used between entities from different sources
-  * I'm not sure if confidence should be a number...
 
 ### $id: https\://schema.ebrains.eu/sands/core/terminology.schema.json <a name="terminology"></a>
 | property | is | expects | max # |
@@ -105,11 +75,6 @@
 | `releaseDate` | req | string (date) | 1 |
 | `supportedByEBRAINS` | req | boolean | 1 |
 | `version` | req | string (free text) | 1 |
-* feedback LZ:
-  * replace `anatomicalDefinitions` wiht `anatomicalEntities`
-  * can a terminology have versions that are independent of the atlas version?
-    * yes -> keep the element and use it to group the corresponding entities
-    * no -> delete scheman, keep it only as property of brainAtlas and directly connect to the corresponding entities
 
 ***
 
