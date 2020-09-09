@@ -26,86 +26,111 @@
 | `performedBy` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotationToEntity.schema.json <a name="annotationToEntity"></a>
-| property | is | expects | max # |
-| :--- | :--- | :--- | :--- |
-| `anatomicalEntity` | req | `https://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
-| `annotation` | req | `https://schema.ebrains.eu/sands/Annotation` | 1 |
-| `performedBy` | req | `https://schema.ebrains.eu/controlledterm` | 1 |
-| `verifiable` | req | boolean | 1 |
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/AnnotationToEntity"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/annotationToEntity/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `anatomicalEntity`| object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - 1|
+| `annotation` | object (type: `https://schema.ebrains.eu/sands/Annotation`) | 1 - 1 |
+| `performedBy` | object (type: `https://schema.ebrains.eu/controlledterm`) |  1 - 1 |
+| `verifiable` | boolean (True or False) | 1 - 1 |
 
-### $id: https\://schema.ebrains.eu/sands/core/brainatlas.schema.json <a name="brainAtlas"></a>
-| property | is | expects | max # |
-| :--- | :--- | :--- | :--- |
-| `alias` | req | string (free text) | 1 |
-| `annotationSet` | req | `https://schema.ebrains.eu/sands/Annotation` | N |
-| `coordinateSpace` | req | `https://schema.ebrains.eu/sands/CoordinateSpace` | 1 |
-| `fullName` | req | string (free text) | 1 |
-| `referenceDataset` | opt | `https://schema.ebrains.eu/openminds/DatasetVersion` | 1 |
-| `relatedOntology` | opt | string (IRI) | 1 |
-| `releaseDate` | req | string (date) | 1 |
-| `supportedByEBRAINS` | req | boolean | 1 |
-| `terminology` | req | `https://schema.ebrains.eu/sands/Terminology` | N |
-| `version` | req | string (free text) | 1 |
+### $id: https\://schema.ebrains.eu/sands/core/brainAtlas.schema.json <a name="brainAtlas"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/BrainAtlas"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/brainAtlas/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `alias` | string (free text) | 1 - 1 |
+| `annotationSet` | object (type: `https://schema.ebrains.eu/sands/Annotation`) | 1 - n | 
+| `coordinateSpace` | object (type: `https://schema.ebrains.eu/sands/CoordinateSpace`) | 1 - 1 |
+| `fulleName` | string (free text) | 1 - 1 |
+| `referenceDataset` | object (type: `https://schema.ebrains.eu/openminds/DatasetVersion`) | 1 - 1 |
+| `relatedOntology` | string (pattern: IRI) | 0 - 1 |
+| `releaseDate` | string (pattern: date) | 1 - 1 |
+| `supportedByEBRAINS` | boolean (True or False) | 1 - 1 |
+| `terminology` | object (type: `https://schema.ebrains.eu/sands/Terminology`) | 1 - n | 
+| `version` | string (free text) | 1 - 1 |  
 
 ### $id: https\://schema.ebrains.eu/sands/core/coordinateSpace.schema.json <a name="coordinateSpace"></a>
-| property | is | expects | max # |
-| :--- | :--- | :--- | :--- |
-| `alias` | req | string (free text) | 1 |
-| `axes` | req | `https://schema.ebrains.eu/sands/Axes` | 1 |
-| `defaultImages` | opt | `https://schema.ebrains.eu/openminds/FileInstance` | N |
-| `fullName` | req | string (free text) | 1 |
-| `relatedOntology` | opt | string (IRI) | 1 |
-| `releaseDate` | req | string (date) | 1 |
-| `supportedByEBRAINS` | req | boolean | 1 |
-| `version` | req | string (free text) | 1 |
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/CoordinateSpace"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/coordinateSpace/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `alias` | string (free text) | 1 - 1 |
+| `axes` | object (type: `https://schema.ebrains.eu/sands/Axes`) | 1 - 1 |
+| `defaultImages` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 0 - n |
+| `fullName` | string (free text) | 1 - 1 |
+| `relatedOntology` | string (pattern: IRI) | 0 - 1 |
+| `releaseDate` | string (pattern: date) | 1 - 1 |
+| `supportedByEBRAINS` | boolean (True or False) | 1 - 1 |
+| `version` | string (free text) | 1 - 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/entityToEntity.schema.json <a name="entityToEntity"></a>
-| property | is | expects | max # |
-| :--- | :--- | :--- | :--- |
-| `anatomicalEntityObject` | req | `https://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
-| `anatomicalEntitySubject` | req | `https://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
-| `confidence` | req | number | 1 |
-| `performedBy` | req | `https://schema.ebrains.eu/controlledterm` | 1 |
-| `relationType` | req | `https://schema.ebrains.eu/controlledterm` | 1 |
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/EntityToEntity"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/entityToEntity/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `anatomicalEntityObject` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - 1 |
+| `anatomicalEntitySubject` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - 1 |
+| `confidence` | number | 1 - 1 |
+| `performedBy` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
+| `relationType` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 | 
 
 ### $id: https\://schema.ebrains.eu/sands/core/terminology.schema.json <a name="terminology"></a>
-| property | is | expects | max # |
-| :--- | :--- | :--- | :--- |
-| `alias` | req | string (free text) | 1 |
-| `anatomicalDefinitions` | req | `https://schema.ebrains.eu/sands/AnatomicalDefinition` | N |
-| `definedIn` | req | `https://schema.ebrains.eu/openminds/FileInstance` | N |
-| `fullName` | req | string (free text) | 1 |
-| `relatedOntology` | opt | string (IRI) | 1 |
-| `releaseDate` | req | string (date) | 1 |
-| `supportedByEBRAINS` | req | boolean | 1 |
-| `version` | req | string (free text) | 1 |
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/Terminology"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/terminology/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `alias` | string (free text) | 1 - 1 |
+| `anatomicalDefinitions` | object (type: `https://schema.ebrains.eu/sands/AnatomicalDefinition`) | 1 - n |
+| `definedIn` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 1 - n |
+| `fullName` | string (free text) | 1 - 1 |
+| `relatedOntology` | string (IRI) | 0 - 1 | 
+| `releaseDate` | string (pattern: date) | 1 - 1 |
+| `supportedByEBRAINS` | boolean (True or False) | 1 - 1 |
+| `version` | string (free text) | 1 - 1 |
 
 ***
 
 ## SANDS/ELEMENTS
 
-### $id: https\://schema.ebrains.eu/sands/elements/annotationFile.schema.json <a name="annotationFile"></a>
-| property | is | expects | max # |
-| :--- | :--- | :--- | :--- |
-| `annotationFile` | req | `https://schema.ebrains.eu/openminds/FileInstance` | 1 |
-| `internalFileIdentifier` | req | string (free text) | 1 |
+### $id: https\://schema.ebrains.eu/sands/core/annotationFile.schema.json <a name="annotationFile"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/AnnotationFile"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/annotationFile/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `annotationFile` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 1 - 1 |
+| `internalFileIdentifier` | string (free text) | 1 -1 |
 
-### $id: https\://schema.ebrains.eu/sands/elements/coordinates.schema.json <a name="coordinates"></a>
-| property | is | expects | max # |
-| :--- | :--- | :--- | :--- |
-| `coordinates` | req | array (3; number) | 1 |
-| `coordinateSpace` | req | `https://schema.ebrains.eu/sands/CoordinateSpace` | 1 |
+### $id: https\://schema.ebrains.eu/sands/core/coordinates.schema.json <a name="coordinates"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/Coordinates"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/coordinates/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `coordinates` | array (3; number) | 1 - 1 |
+| `coordinateSpace` | object (type: `https://schema.ebrains.eu/sands/CoordinateSpace`) | 1 - 1 |
 
-### $id: https\://schema.ebrains.eu/sands/elements/image.schema.json <a name="image"></a>
-| property | is | expects | max # |
-| :--- | :--- | :--- | :--- |
-| `axes` | req | `https://schema.ebrains.eu/sands/Axes` | 1 |
-| `spacing` | req | `https://schema.ebrains.eu/sands/Spacing` | 1 |
-| `definedIn` | opt | `https://schema.ebrains.eu/openminds/FileInstance` | 1 |
+### $id: https\://schema.ebrains.eu/sands/core/image.schema.json <a name="image"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/Image"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/image/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `axes` | object (type: `https://schema.ebrains.eu/sands/Axes`) | 1 - 1 |
+| `spacing` | object (type: `https://schema.ebrains.eu/sands/Spacing`) | 1 - 1 |
+| `definedIn` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 0 - 1 |
 
 ***
 
 ## SANDS/OPTIONS
+
+### $id: https\://schema.ebrains.eu/sands/core/axes.schema.json <a name="axes"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/Axes"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/axes/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+
+### OLD WIKI DESIGN:
+
 
 ### $id: https\://schema.ebrains.eu/sands/options/axes.schema.json <a name="axes"></a>
 | property | is | expects | max # |
