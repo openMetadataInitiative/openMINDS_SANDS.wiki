@@ -12,16 +12,18 @@
 | `source` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotation.schema.json <a name="annotation"></a>
-| property | is | expects | max # |
-| :--- | :--- | :--- | :--- |
-| `anatomicalEntity` | req | `https://schema.ebrains.eu/sands/AnatomicalEntity` | N? |
-| `annotationFile` | req | `https://schema.ebrains.eu/sands/AnnotationFile` | N |
-| `criteria` | req | `https\://schema.ebrains.eu/openminds/Protocol` | 1 |
-| `criteriaType` | req | `https://schema.ebrains.eu/controlledterm` | 1 |
-| `inspiredBy` | req | `https://schema.ebrains.eu/openminds/FileInstance` | N |
-| `navigationRules` | req | `https://schema.ebrains.eu/sands/NavigationRules` | N |
-| `nativeCoordinateSpace` | req | `https://schema.ebrains.eu/sands/CoordinateSpace` | 1 |
-| `performedBy` | req | `https://schema.ebrains.eu/controlledterm` | 1 |
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/Annotation"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/annotation/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `anatomicalEntity` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - n |
+| `annotationFile` | object (type: `https://schema.ebrains.eu/sands/AnnotationFile`) | 1 - n |
+| `criteria` | object (type: `https://schema.ebrains.eu/openminds/Protocol\|ProtocolExecution`) | 1 - n |
+| `criteriaType` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
+| `inspiredBy` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 1 - n |
+| `navigationRules` | object (type: `https://schema.ebrains.eu/sands/NavigationRules`) | 1 - n |
+| `nativeCoordinateSpace` | object (type: `https://schema.ebrains.eu/sands/CoordinateSpace`) | 1 - 1 |
+| `performedBy` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotationToEntity.schema.json <a name="annotationToEntity"></a>
 | property | is | expects | max # |
