@@ -1,13 +1,15 @@
 ## SANDS/CORE
 
 ### $id: https\://schema.ebrains.eu/sands/core/anatomicalEntity.schema.json <a name="anatomicalEntity"></a>
-| property | is | expects | max # |
-| :--- | :--- | :--- | :--- |
-| `laterality` | opt | `https://schema.ebrains.eu/controlledterm` | 2 |
-| `nameOfLocation` | req | string (free text) | 1 |
-| `parentStructure` | opt | `https://schema.ebrains.eu/sands/AnatomicalEntity` | 1 |
-| `performedBy` | req | `https://schema.ebrains.eu/controlledterm` | 1 |
-| `source` | req | `https://schema.ebrains.eu/controlledterm` | 1 |
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/AnatomicalEntity"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/anatomicalEntity/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `laterality` | object (type: `https://schema.ebrains.eu/controlledterm`) | 0 - 2 |
+| `nameOfLocation` | string (free text) | 1 - 1 |
+| `parentStructure` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 0 - 1 |
+| `performedBy` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
+| `source` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotation.schema.json <a name="annotation"></a>
 | property | is | expects | max # |
