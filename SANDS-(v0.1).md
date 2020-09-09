@@ -128,23 +128,18 @@
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/Axes"`) | 1 - 1 |
 | `@id` | string (pattern: `"sands/v0.1/core/axes/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `origin` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
+| `units` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
+| `directions` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
+| `anatomicalLables` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
+| `indexingParameters` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
 
-### OLD WIKI DESIGN:
-
-
-### $id: https\://schema.ebrains.eu/sands/options/axes.schema.json <a name="axes"></a>
-| property | is | expects | max # |
-| :--- | :--- | :--- | :--- |
-| `origin` | req | `https://schema.ebrains.eu/controlledterm` | 1 |
-| `units` | req | `https://schema.ebrains.eu/controlledterm` | 1 |
-| `directions` | req | `https://schema.ebrains.eu/controlledterm` | 1 |
-| `anatomicalLables` | req | `https://schema.ebrains.eu/controlledterm` | 1 |
-| `indexingParameters` | req | `https://schema.ebrains.eu/controlledterm` | 1 |
-
-### $id: https\://schema.ebrains.eu/sands/options/indexingParameters.schema.json <a name="indexingParameters"></a>
-| property | is | expects | max # |
-| :--- | :--- | :--- | :--- |
-| `units` | req | `https://schema.ebrains.eu/controlledterm` | 1 |
-| `axesMin` | req | array (number) | 3 |
-| `axesMax` | req | array (number) | 3 |
-| `steps` | req | array (number) | 3 |
+### $id: https\://schema.ebrains.eu/sands/core/indexingParameters.schema.json <a name="indexingParameters"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/IndexingParameters"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/indexingParameters/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `units` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
+| `axesMin` | array (3; number) | 1 - 1 |
+| `axesMax` | array (3; number) | 1 - 1 |
+| `steps` | array (3; number) | 1 - 1 |
