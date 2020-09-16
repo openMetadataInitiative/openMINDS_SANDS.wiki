@@ -1,3 +1,16 @@
+# Overview <a name="Overview"></a>	
+
+| SANDS/CORE                                            | SANDS/ELEMENTS                                     | SANDS/OPTIONS  |
+|:------------------------------------------------------|:---------------------------------------------------|:---------------|
+| [anotomicalEntity.schema.json](#anotomicalEntity)     | [annotationFile.schema.json](#annotationFile)      | [axes.schema.json](#axes) |
+| [annotation.schema.json](#annotation)                 | [coordinates.schema.json](#coordinates)            | [indexingParameters.schema.json](#indexingParameters) |  
+| [annotationToEntity.schema.json](#annotationToEntity) | [image.schema.json](#image)                        |  |
+| [brainatlas.schema.json](#brainAtlas)                 |                                                    |  |
+| [coordinatespace.schema.json](#coordinateSpace)       |                                                    |  |
+| [entityToEntity.schema.json](#entityToEntity)         |                                                    |  |
+| [terminology.schema.json](#terminology)               |                                                    |  |
+ 
+
 ## SANDS/CORE
 
 ### $id: https\://schema.ebrains.eu/sands/core/anatomicalEntity.schema.json <a name="anatomicalEntity"></a>
@@ -90,6 +103,8 @@
 | `supportedByEBRAINS` | boolean (True or False) | 1 - 1 |
 | `version` | string (free text) | 1 - 1 |
 
+Back to the [Overview of schemata](#Overview) 
+
 ***
 
 ## SANDS/ELEMENTS
@@ -119,6 +134,8 @@
 | `spacing` | object (type: `https://schema.ebrains.eu/sands/Spacing`) | 1 - 1 |
 | `definedIn` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 0 - 1 |
 
+Back to the [Overview of schemata](#Overview) 
+
 ***
 
 ## SANDS/OPTIONS
@@ -143,3 +160,5 @@
 | `axesMin` | array (3; number) | 1 - 1 |
 | `axesMax` | array (3; number) | 1 - 1 |
 | `steps` | array (3; number) | 1 - 1 |
+
+Back to the [Overview of schemata](#Overview) 
