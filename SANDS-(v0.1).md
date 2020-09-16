@@ -2,7 +2,7 @@
 
 | SANDS/CORE                                            | SANDS/ELEMENTS                                     | SANDS/OPTIONS  |
 |:------------------------------------------------------|:---------------------------------------------------|:---------------|
-| [anotomicalEntity.schema.json](#anotomicalEntity)     | [annotationFile.schema.json](#annotationFile)      | [axes.schema.json](#axes) |
+| [anatomicalEntity.schema.json](#anatomicalEntity)     | [annotationFile.schema.json](#annotationFile)      | [axes.schema.json](#axes) |
 | [annotation.schema.json](#annotation)                 | [coordinates.schema.json](#coordinates)            | [indexingParameters.schema.json](#indexingParameters) |  
 | [annotationToEntity.schema.json](#annotationToEntity) | [image.schema.json](#image)                        |  |
 | [brainatlas.schema.json](#brainAtlas)                 |                                                    |  |
