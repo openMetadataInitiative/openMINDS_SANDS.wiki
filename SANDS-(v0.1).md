@@ -114,7 +114,7 @@ Back to the [Overview of schemata](#Overview)
 | `annotationFile` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 1 - 1 |
 | `internalFileIdentifier` | string (free text) | 1 -1 |
 
-### $id: https\://schema.ebrains.eu/sands/core/coordinates.schema.json <a name="coordinates"></a>
+### $id: https\://schema.ebrains.eu/sands/core/coordinates.schema.json <a name="coordinate"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/Coordinates"`) | 1 - 1 |
@@ -127,18 +127,25 @@ Back to the [Overview of schemata](#Overview)
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/Electrode"`) | 1 - 1 |
 | `@id` | string (pattern: `"sands/v0.1/core/electrode/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `identifier` | string (free text) | 1 - 1 |
+| `contacts` | object (type: `https://schema.ebrains.eu/sands/ElectrodeContact`) | 1 - N |
 
 ### $id: https\://schema.ebrains.eu/sands/core/electrodeArray.schema.json <a name="electrodeArray"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/ElectrodeArray"`) | 1 - 1 |
 | `@id` | string (pattern: `"sands/v0.1/core/electrodeArray/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `identifier` | string (free text) | 1 - 1 |
+| `electrodes` | object (type: `https://schema.ebrains.eu/sands/Electrode`) | 2 - N |
 
 ### $id: https\://schema.ebrains.eu/sands/core/electrodeContact.schema.json <a name="electrodeContact"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/ElectrodeContact"`) | 1 - 1 |
 | `@id` | string (pattern: `"sands/v0.1/core/electrodeContact/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `identifier` | string (free text) | 1 - 1 |
+| `coordinate` | object (type: `https://schema.ebrains.eu/sands/Coordinate`) | 1 - 1 |
+| `definedIn` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 1 - n |
 
 ### $id: https\://schema.ebrains.eu/sands/core/image.schema.json <a name="image"></a>
 | property | expects | count |
