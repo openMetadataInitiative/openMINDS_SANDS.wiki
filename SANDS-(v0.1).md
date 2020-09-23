@@ -1,14 +1,14 @@
 # Overview <a name="Overview"></a>	
 
-| SANDS/CORE                                            | SANDS/ELEMENTS                                     | SANDS/OPTIONS  |
-|:------------------------------------------------------|:---------------------------------------------------|:---------------|
-| [anatomicalEntity.schema.json](#anatomicalEntity)     | [annotationFile.schema.json](#annotationFile)      | [axes.schema.json](#axes) |
-| [annotation.schema.json](#annotation)                 | [coordinates.schema.json](#coordinates)            | [indexingParameters.schema.json](#indexingParameters) |  
-| [annotationToEntity.schema.json](#annotationToEntity) | [image.schema.json](#image)                        |  |
-| [brainatlas.schema.json](#brainAtlas)                 |                                                    |  |
-| [coordinatespace.schema.json](#coordinateSpace)       |                                                    |  |
-| [entityToEntity.schema.json](#entityToEntity)         |                                                    |  |
-| [terminology.schema.json](#terminology)               |                                                    |  |
+| SANDS/CORE | SANDS/ELEMENTS | SANDS/OPTIONS |
+|:-----------|:---------------|:--------------|
+| [anatomicalEntity.schema.json](#anatomicalEntity) | [annotationFile.schema.json](#annotationFile) | [axes.schema.json](#axes) |
+| [annotation.schema.json](#annotation) | [coordinates.schema.json](#coordinates) | [indexingParameters.schema.json](#indexingParameters) |  
+| [annotationToEntity.schema.json](#annotationToEntity) | [electrode.schema.json](#electrode) |  |
+| [brainAtlas.schema.json](#brainAtlas) | [electrodeArray.schema.json](#electrodeArray) |  |
+| [coordinateSpace.schema.json](#coordinateSpace) | [electrodeContact.schema.json](#electrodeContact) |  |
+| [entityToEntity.schema.json](#entityToEntity) | [image.schema.json](#image) |  |
+| [terminology.schema.json](#terminology) |  |  |
  
 
 ## SANDS/CORE
@@ -18,10 +18,8 @@
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/AnatomicalEntity"`) | 1 - 1 |
 | `@id` | string (pattern: `"sands/v0.1/core/anatomicalEntity/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
-| `laterality` | object (type: `https://schema.ebrains.eu/controlledterm`) | 0 - 2 |
 | `nameOfLocation` | string (free text) | 1 - 1 |
 | `parentStructure` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 0 - 1 |
-| `performedBy` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
 | `source` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotation.schema.json <a name="annotation"></a>
@@ -36,7 +34,6 @@
 | `inspiredBy` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 1 - n |
 | `navigationRules` | object (type: `https://schema.ebrains.eu/sands/NavigationRules`) | 1 - n |
 | `nativeCoordinateSpace` | object (type: `https://schema.ebrains.eu/sands/CoordinateSpace`) | 1 - 1 |
-| `performedBy` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotationToEntity.schema.json <a name="annotationToEntity"></a>
 | property | expects | count |
@@ -56,7 +53,7 @@
 | `alias` | string (free text) | 1 - 1 |
 | `annotationSet` | object (type: `https://schema.ebrains.eu/sands/Annotation`) | 1 - n | 
 | `coordinateSpace` | object (type: `https://schema.ebrains.eu/sands/CoordinateSpace`) | 1 - 1 |
-| `fulleName` | string (free text) | 1 - 1 |
+| `fullName` | string (free text) | 1 - 1 |
 | `referenceDataset` | object (type: `https://schema.ebrains.eu/openminds/DatasetVersion`) | 1 - 1 |
 | `relatedOntology` | string (pattern: IRI) | 0 - 1 |
 | `releaseDate` | string (pattern: date) | 1 - 1 |
@@ -124,6 +121,24 @@ Back to the [Overview of schemata](#Overview)
 | `@id` | string (pattern: `"sands/v0.1/core/coordinates/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
 | `coordinates` | array (3; number) | 1 - 1 |
 | `coordinateSpace` | object (type: `https://schema.ebrains.eu/sands/CoordinateSpace`) | 1 - 1 |
+
+### $id: https\://schema.ebrains.eu/sands/core/electrode.schema.json <a name="electrode"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/Electrode"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/electrode/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+
+### $id: https\://schema.ebrains.eu/sands/core/electrodeArray.schema.json <a name="electrodeArray"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/ElectrodeArray"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/electrodeArray/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+
+### $id: https\://schema.ebrains.eu/sands/core/electrodeContact.schema.json <a name="electrodeContact"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/ElectrodeContact"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/electrodeContact/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
 
 ### $id: https\://schema.ebrains.eu/sands/core/image.schema.json <a name="image"></a>
 | property | expects | count |
