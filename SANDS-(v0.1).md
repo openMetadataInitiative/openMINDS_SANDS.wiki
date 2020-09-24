@@ -134,7 +134,7 @@ Back to [OVERVIEW](#overview)
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/Electrode"`) | 1 - 1 |
 | `@id` | string (pattern: `"sands/v0.1/core/electrode/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
 | `identifier` | string (free text) | 1 - 1 |
-| `contacts` | object (type: `https://schema.ebrains.eu/sands/ElectrodeContact`) | 1 - N |
+| `electrodeContacts` | object (type: `https://schema.ebrains.eu/sands/ElectrodeContact`) | 1 - N |
 
 ### $id: https\://schema.ebrains.eu/sands/core/electrodeArray.schema.json <a name="electrodeArray"></a>
 | property | expects | count |
@@ -151,7 +151,9 @@ Back to [OVERVIEW](#overview)
 | `@id` | string (pattern: `"sands/v0.1/core/electrodeContact/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
 | `identifier` | string (free text) | 1 - 1 |
 | `coordinate` | object (type: `https://schema.ebrains.eu/sands/Coordinate`) | 1 - 1 |
-| `definedIn` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 1 - n |
+| `definedIn` | object (type: `https://schema.ebrains.eu/openminds/FileInstance \| https://schema.hbp/cscs/File`) | 0 - n |
+| `relatedRecordings` | object (type: `https://schema.ebrains.eu/openminds/FileInstance \| https://schema.hbp/cscs/File`) | 0 - n |
+| `relatedStimulations` | object (type: `https://schema.ebrains.eu/openminds/FileInstance \| https://schema.hbp/cscs/File`) | 0 - n |
 
 ### $id: https\://schema.ebrains.eu/sands/core/image.schema.json <a name="image"></a>
 | property | expects | count |
