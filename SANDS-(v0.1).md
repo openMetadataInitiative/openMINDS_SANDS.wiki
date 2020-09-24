@@ -21,8 +21,9 @@
 | `@id` | string (pattern: `"sands/v0.1/core/anatomicalEntity/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
 | `nameOfLocation` | string (free text) | 1 - 1 |
 | `parentStructure` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 0 - 1 |
-| `source` | object (type: `https://schema.ebrains.eu/controlledterm`) | 0 - 1 |
 | `relatedOntology` | string (uri) | 0 - 1 |
+| `source` | object (type: `https://schema.ebrains.eu/controlledterm`) | 0 - 1 |
+
 
 For more details have a look at the raw [anatomicalEntity.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/anatomicalEntity.schema.json).  
 Back to [OVERVIEW](#overview).
