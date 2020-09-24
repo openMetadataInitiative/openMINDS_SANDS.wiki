@@ -1,4 +1,4 @@
-# Overview <a name="Overview"></a>	
+# OVERVIEW <a name="overview"></a>	
 
 | SANDS/CORE | SANDS/ELEMENTS | SANDS/OPTIONS |
 |:-----------|:---------------|:--------------|
@@ -9,7 +9,8 @@
 | [coordinateSpace.schema.json](#coordinateSpace) | [electrodeContact.schema.json](#electrodeContact) |  |
 | [entityToEntity.schema.json](#entityToEntity) | [image.schema.json](#image) |  |
 | [terminology.schema.json](#terminology) |  |  |
- 
+
+***
 
 ## SANDS/CORE
 
@@ -22,6 +23,9 @@
 | `parentStructure` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 0 - 1 |
 | `source` | object (type: `https://schema.ebrains.eu/controlledterm`) | 0 - 1 |
 | `relatedOntology` | string (uri) | 0 - 1 |
+
+For more details have a look at the raw [anatomicalEntity.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/anatomicalEntity.schema.json).  
+Back to [OVERVIEW](#overview).
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotation.schema.json <a name="annotation"></a>
 | property | expects | count |
@@ -101,7 +105,7 @@
 | `supportedByEBRAINS` | boolean (True or False) | 1 - 1 |
 | `version` | string (free text) | 1 - 1 |
 
-Back to the [Overview of schemata](#Overview) 
+Back to [OVERVIEW](#overview) 
 
 ***
 
@@ -157,7 +161,7 @@ Back to the [Overview of schemata](#Overview)
 | `spacing` | object (type: `https://schema.ebrains.eu/sands/Spacing`) | 1 - 1 |
 | `definedIn` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 0 - 1 |
 
-Back to the [Overview of schemata](#Overview) 
+Back to [OVERVIEW](#overview) 
 
 ***
 
@@ -184,4 +188,4 @@ Back to the [Overview of schemata](#Overview)
 | `axesMax` | array (3; number) | 1 - 1 |
 | `steps` | array (3; number) | 1 - 1 |
 
-Back to the [Overview of schemata](#Overview) 
+Back to [OVERVIEW](#overview).
