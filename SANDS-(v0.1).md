@@ -134,7 +134,7 @@ Back to [OVERVIEW](#overview)
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/Electrode"`) | 1 - 1 |
 | `@id` | string (pattern: `"sands/v0.1/core/electrode/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
 | `identifier` | string (free text) | 1 - 1 |
-| `electrodeContacts` | object (type: `https://schema.ebrains.eu/sands/ElectrodeContact`) | 1 - N |
+| `electrodeContacts` | object (type: `https://schema.ebrains.eu/sands/ElectrodeContact`) | 1 - n |
 
 ### $id: https\://schema.ebrains.eu/sands/core/electrodeArray.schema.json <a name="electrodeArray"></a>
 | property | expects | count |
@@ -142,7 +142,7 @@ Back to [OVERVIEW](#overview)
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/ElectrodeArray"`) | 1 - 1 |
 | `@id` | string (pattern: `"sands/v0.1/core/electrodeArray/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
 | `identifier` | string (free text) | 1 - 1 |
-| `electrodes` | object (type: `https://schema.ebrains.eu/sands/Electrode`) | 2 - N |
+| `electrodes` | object (type: `https://schema.ebrains.eu/sands/Electrode`) | 2 - n |
 
 ### $id: https\://schema.ebrains.eu/sands/core/electrodeContact.schema.json <a name="electrodeContact"></a>
 | property | expects | count |
