@@ -48,15 +48,34 @@ Back to [OVERVIEW](#overview).
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/BrainAtlas"`) | 1 - 1 |
 | `@id` | string (pattern: `"sands/v0.1/core/brainAtlas/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
 | `alias` | string (free text) | 1 - 1 |
+| `description` | string (free text) | 1 - 1 |
+| `fullName` | string (free text) | 1 - 1 |
+| `hasVersions` | object (type: `https://schema.ebrains.eu/sands/BrainAtlasVersion`) | 1 - n | 
+| `referenceProject` | object (type: `https://schema.ebrains.eu/openminds/Project\|https://schema.ebrains.eu/minds/Project`) | 0 - 1 |
+
+For more details have a look at the raw [brainAtlas.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/brainAtlas.schema.json).  
+Back to [OVERVIEW](#overview).
+
+### $id: https\://schema.ebrains.eu/sands/core/brainAtlasVersion.schema.json <a name="brainAtlasVersion"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/BrainAtlasVersion"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/brainAtlasVersion/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `alias` | string (free text) | 1 - 1 |
+| `alternativeVersionOf` | object (type: `https://schema.ebrains.eu/sands/BrainAtlasVersion`) | 0 - n | 
 | `annotationSet` | object (type: `https://schema.ebrains.eu/sands/Annotation`) | 1 - n | 
 | `coordinateSpace` | object (type: `https://schema.ebrains.eu/sands/CoordinateSpace`) | 1 - 1 |
 | `fullName` | string (free text) | 1 - 1 |
-| `referenceDataset` | object (type: `https://schema.ebrains.eu/openminds/DatasetVersion`) | 1 - 1 |
-| `relatedOntology` | string (pattern: IRI) | 0 - 1 |
+| `newVersionOf` | object (type: `https://schema.ebrains.eu/sands/BrainAtlasVersion`) | 0 - n | 
+| `referenceDataset` | object (type: `https://schema.ebrains.eu/openminds/DatasetVersion\|https://schema.ebrains.eu/minds/Dataset`) | 0 - 1 |
+| `relatedOntology` | string (pattern: URI) | 0 - 1 |
 | `releaseDate` | string (pattern: date) | 1 - 1 |
-| `supportedByEBRAINS` | boolean (True or False) | 1 - 1 |
-| `terminology` | object (type: `https://schema.ebrains.eu/sands/Terminology`) | 1 - n | 
-| `version` | string (free text) | 1 - 1 |  
+| `terminology` | object (type: `https://schema.ebrains.eu/sands/Terminology`) | 1 - 1 | 
+| `versionIdentifier` | string (free text) | 1 - 1 |  
+| `versionInnovation` | string (free text) | 1 - 1 |  
+
+For more details have a look at the raw [brainAtlasVersion.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/brainAtlasVersion.schema.json).  
+Back to [OVERVIEW](#overview).
 
 ### $id: https\://schema.ebrains.eu/sands/core/coordinateSpace.schema.json <a name="coordinateSpace"></a>
 | property | expects | count |
