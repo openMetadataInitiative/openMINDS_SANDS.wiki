@@ -4,10 +4,9 @@
 |:-----------|:---------------|:--------------|
 | [anatomicalEntity.schema.json](#anatomicalEntity) | [coordinates.schema.json](#coordinates) | [axes.schema.json](#axes) |
 | [annotation.schema.json](#annotation) | [electrode.schema.json](#electrode) | [indexingParameters.schema.json](#indexingParameters) |  
-| [annotationToEntity.schema.json](#annotationToEntity) | [electrodeArray.schema.json](#electrodeArray) |  |
-| [brainAtlas.schema.json](#brainAtlas) | [electrodeContact.schema.json](#electrodeContact) |  |
+| [brainAtlas.schema.json](#brainAtlas) | [electrodeArray.schema.json](#electrodeArray) |  |
+| [brainAtlasVersion.schema.json](#brainAtlasVersion) | [electrodeContact.schema.json](#electrodeContact) |  |
 | [coordinateSpace.schema.json](#coordinateSpace) | [image.schema.json](#image) |  |
-| [entityToEntity.schema.json](#entityToEntity) |  |  |
 | [terminology.schema.json](#terminology) |  |  |
 
 ***
@@ -23,7 +22,6 @@
 | `parentStructure` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 0 - 1 |
 | `relatedOntology` | string (uri) | 0 - 1 |
 | `source` | object (type: `https://schema.ebrains.eu/controlledterm`) | 0 - 1 |
-
 
 For more details have a look at the raw [anatomicalEntity.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/anatomicalEntity.schema.json).  
 Back to [OVERVIEW](#overview).
@@ -41,15 +39,8 @@ Back to [OVERVIEW](#overview).
 | `relatedAtlasTerm` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 0 - n |
 | `visualizedIn` | object (type: `https://schema.ebrains.eu/sands/VisualizationParameters`) | 1 - n |
 
-### $id: https\://schema.ebrains.eu/sands/core/annotationToEntity.schema.json <a name="annotationToEntity"></a>
-| property | expects | count |
-| :--- | :--- | :--- |
-| `@type` | string (constant: `"https://schema.ebrains.eu/sands/AnnotationToEntity"`) | 1 - 1 |
-| `@id` | string (pattern: `"sands/v0.1/core/annotationToEntity/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
-| `anatomicalEntity`| object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - 1|
-| `annotation` | object (type: `https://schema.ebrains.eu/sands/Annotation`) | 1 - 1 |
-| `performedBy` | object (type: `https://schema.ebrains.eu/controlledterm`) |  1 - 1 |
-| `verifiable` | boolean (True or False) | 1 - 1 |
+For more details have a look at the raw [annotation.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/annotation.schema.json).  
+Back to [OVERVIEW](#overview).
 
 ### $id: https\://schema.ebrains.eu/sands/core/brainAtlas.schema.json <a name="brainAtlas"></a>
 | property | expects | count |
