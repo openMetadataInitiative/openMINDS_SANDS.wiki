@@ -2,12 +2,12 @@
 
 | SANDS/CORE | SANDS/ELEMENTS | SANDS/OPTIONS |
 |:-----------|:---------------|:--------------|
-| [anatomicalEntity.schema.json](#anatomicalEntity) | [annotationFile.schema.json](#annotationFile) | [axes.schema.json](#axes) |
-| [annotation.schema.json](#annotation) | [coordinates.schema.json](#coordinates) | [indexingParameters.schema.json](#indexingParameters) |  
-| [annotationToEntity.schema.json](#annotationToEntity) | [electrode.schema.json](#electrode) |  |
-| [brainAtlas.schema.json](#brainAtlas) | [electrodeArray.schema.json](#electrodeArray) |  |
-| [coordinateSpace.schema.json](#coordinateSpace) | [electrodeContact.schema.json](#electrodeContact) |  |
-| [entityToEntity.schema.json](#entityToEntity) | [image.schema.json](#image) |  |
+| [anatomicalEntity.schema.json](#anatomicalEntity) | [coordinates.schema.json](#coordinates) | [axes.schema.json](#axes) |
+| [annotation.schema.json](#annotation) | [electrode.schema.json](#electrode) | [indexingParameters.schema.json](#indexingParameters) |  
+| [annotationToEntity.schema.json](#annotationToEntity) | [electrodeArray.schema.json](#electrodeArray) |  |
+| [brainAtlas.schema.json](#brainAtlas) | [electrodeContact.schema.json](#electrodeContact) |  |
+| [coordinateSpace.schema.json](#coordinateSpace) | [image.schema.json](#image) |  |
+| [entityToEntity.schema.json](#entityToEntity) |  |  |
 | [terminology.schema.json](#terminology) |  |  |
 
 ***
@@ -33,13 +33,13 @@ Back to [OVERVIEW](#overview).
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/Annotation"`) | 1 - 1 |
 | `@id` | string (pattern: `"sands/v0.1/core/annotation/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
-| `anatomicalEntity` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - n |
-| `annotationFile` | object (type: `https://schema.ebrains.eu/sands/AnnotationFile`) | 1 - n |
-| `criteria` | object (type: `https://schema.ebrains.eu/openminds/Protocol\|ProtocolExecution`) | 1 - n |
+| `criteria` | object (type: `https://schema.ebrains.eu/openminds/Protocol\|ProtocolExecution`) | 0 - n |
 | `criteriaType` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
-| `inspiredBy` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 1 - n |
-| `navigationRules` | object (type: `https://schema.ebrains.eu/sands/NavigationRules`) | 1 - n |
-| `nativeCoordinateSpace` | object (type: `https://schema.ebrains.eu/sands/CoordinateSpace`) | 1 - 1 |
+| `inspiredBy` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 0 - n |
+| `laterality` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 2 |
+| `namingTerm` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - 1 |
+| `relatedAtlasTerm` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 0 - n |
+| `visualizedIn` | object (type: `https://schema.ebrains.eu/sands/VisualizationParameters`) | 1 - n |
 
 ### $id: https\://schema.ebrains.eu/sands/core/annotationToEntity.schema.json <a name="annotationToEntity"></a>
 | property | expects | count |
