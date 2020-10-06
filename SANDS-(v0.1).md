@@ -33,13 +33,14 @@ Back to [OVERVIEW](#overview).
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/Annotation"`) | 1 - 1 |
 | `@id` | string (pattern: `"sands/v0.1/core/annotation/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `alias` | string (free text) | 0 - 1 | 
 | `criteria` | object (type: `https://schema.ebrains.eu/openminds/Protocol\|ProtocolExecution`) | 0 - 1 |
 | `criteriaType` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
 | `inspiredBy` | object (type: `https://schema.ebrains.eu/sands/Image`) | 0 - n |
 | `laterality` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 2 |
 | `namingTerm` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - n |
 | `relatedAtlasTerm` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 0 - n |
-| `visualizedIn` | object (type: `https://schema.ebrains.eu/sands/VisualizationParameters`) | 1 |
+| `visualizedIn` | object (type: `https://schema.ebrains.eu/sands/VisualizationParameters`) | 1 - 1 |
 
 For more details have a look at the raw [annotation.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/annotation.schema.json).  
 Back to [OVERVIEW](#overview).
