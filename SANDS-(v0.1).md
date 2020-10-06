@@ -19,11 +19,11 @@
 | property | expects | count |
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/AnatomicalEntity"`) | 1 - 1 |
-| `@id` | string (pattern: `"sands/v0.1/core/anatomicalEntity/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/anatomicalentity/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
 | `nameOfLocation` | string (free text) | 1 - 1 |
 | `parentStructure` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 0 - 1 |
 | `relatedOntology` | string (uri) | 0 - 1 |
-| `source` | object (type: `https://schema.ebrains.eu/controlledterm`) | 0 - 1 |
+| `source` | object (type: `https://schema.ebrains.eu/Terminology`) | 0 - 1 |
 
 For more details have a look at the raw [anatomicalEntity.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/anatomicalEntity.schema.json).  
 Back to [OVERVIEW](#overview).
@@ -33,13 +33,13 @@ Back to [OVERVIEW](#overview).
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/Annotation"`) | 1 - 1 |
 | `@id` | string (pattern: `"sands/v0.1/core/annotation/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
-| `criteria` | object (type: `https://schema.ebrains.eu/openminds/Protocol\|ProtocolExecution`) | 0 - n |
+| `criteria` | object (type: `https://schema.ebrains.eu/openminds/Protocol\|ProtocolExecution`) | 0 - 1 |
 | `criteriaType` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
-| `inspiredBy` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 0 - n |
+| `inspiredBy` | object (type: `https://schema.ebrains.eu/sands/Image`) | 0 - n |
 | `laterality` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 2 |
-| `namingTerm` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - 1 |
+| `namingTerm` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - n |
 | `relatedAtlasTerm` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 0 - n |
-| `visualizedIn` | object (type: `https://schema.ebrains.eu/sands/VisualizationParameters`) | 1 - n |
+| `visualizedIn` | object (type: `https://schema.ebrains.eu/sands/VisualizationParameters`) | 1 |
 
 For more details have a look at the raw [annotation.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/annotation.schema.json).  
 Back to [OVERVIEW](#overview).
@@ -48,7 +48,7 @@ Back to [OVERVIEW](#overview).
 | property | expects | count |
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/BrainAtlas"`) | 1 - 1 |
-| `@id` | string (pattern: `"sands/v0.1/core/brainAtlas/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/brainatlas/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
 | `alias` | string (free text) | 1 - 1 |
 | `description` | string (free text) | 1 - 1 |
 | `fullName` | string (free text) | 1 - 1 |
@@ -86,12 +86,14 @@ Back to [OVERVIEW](#overview).
 | `@id` | string (pattern: `"sands/v0.1/core/coordinateSpace/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
 | `alias` | string (free text) | 1 - 1 |
 | `axes` | object (type: `https://schema.ebrains.eu/sands/Axes`) | 1 - 1 |
-| `defaultImages` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 0 - n |
+| `defaultImages` | object (type: `https://schema.ebrains.eu/sands/Image`) | 0 - n |
 | `fullName` | string (free text) | 1 - 1 |
-| `relatedOntology` | string (pattern: IRI) | 0 - 1 |
+| `relatedOntology` | string (pattern: URI) | 0 - 1 |
 | `releaseDate` | string (pattern: date) | 1 - 1 |
-| `supportedByEBRAINS` | boolean (True or False) | 1 - 1 |
-| `version` | string (free text) | 1 - 1 |
+| `versionIdentifier` | string (free text) | 1 - 1 |
+
+For more details have a look at the raw [coordinateSpace.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/coordinateSpace.schema.json).  
+Back to [OVERVIEW](#overview).
 
 ### $id: https\://schema.ebrains.eu/sands/core/entityToEntity.schema.json <a name="entityToEntity"></a>
 | property | expects | count |
@@ -100,9 +102,12 @@ Back to [OVERVIEW](#overview).
 | `@id` | string (pattern: `"sands/v0.1/core/entityToEntity/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
 | `anatomicalEntityObject` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - 1 |
 | `anatomicalEntitySubject` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - 1 |
-| `confidence` | number | 1 - 1 |
-| `performedBy` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
+| `confidence` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
 | `relationType` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 | 
+| `percentalOverlap` | integer (0-100) | 0 - 1 |
+
+For more details have a look at the raw [entityToEntity.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/entityToEntity.schema.json).  
+Back to [OVERVIEW](#overview).
 
 ### $id: https\://schema.ebrains.eu/sands/core/terminology.schema.json <a name="terminology"></a>
 | property | expects | count |
@@ -110,15 +115,29 @@ Back to [OVERVIEW](#overview).
 | `@type` | string (constant: `"https://schema.ebrains.eu/sands/Terminology"`) | 1 - 1 |
 | `@id` | string (pattern: `"sands/v0.1/core/terminology/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
 | `alias` | string (free text) | 1 - 1 |
-| `anatomicalDefinitions` | object (type: `https://schema.ebrains.eu/sands/AnatomicalDefinition`) | 1 - n |
-| `definedIn` | object (type: `https://schema.ebrains.eu/openminds/FileInstance`) | 1 - n |
+| `anatomicalEntities` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - n |
+| `definedIn` | object (type: `https://schema.ebrains.eu/openminds/FileInstance \| https://schema.hbp/cscs/File`) | 0 - n |
 | `fullName` | string (free text) | 1 - 1 |
-| `relatedOntology` | string (IRI) | 0 - 1 | 
+| `relatedOntology` | string (URI) | 0 - 1 | 
 | `releaseDate` | string (pattern: date) | 1 - 1 |
-| `supportedByEBRAINS` | boolean (True or False) | 1 - 1 |
-| `version` | string (free text) | 1 - 1 |
+| `versionIdentifier` | string (free text) | 1 - 1 |
+| `versionInnovation` | string (free text) | 1 - 1 |  
 
-Back to [OVERVIEW](#overview) 
+For more details have a look at the raw [terminology.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/terminology.schema.json).  
+Back to [OVERVIEW](#overview).
+
+### $id: https\://schema.ebrains.eu/sands/core/visualizationParameters.schema.json <a name="visualizationParameters"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://schema.ebrains.eu/sands/visualizationParameters"`) | 1 - 1 |
+| `@id` | string (pattern: `"sands/v0.1/core/visualizationParameters/([A-Za-z0-9_-]+).json"`) | 1 - 1 |
+| `bestViewPoint` | object (type: `https://schema.ebrains.eu/sands/coordinate`) | 1 - 1 |
+| `definedIn` | object (type: `https://schema.ebrains.eu/sands/Image`) | 1 - 1 |
+| `displayColor` | array (3; integer (0-255)) | 0 - 1 |
+| `internalFileIdentifier` | string (free text) | 1 - 1 |
+
+For more details have a look at the raw [visualizationParameters.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/visualizationParameters.schema.json).  
+Back to [OVERVIEW](#overview).
 
 ***
 
