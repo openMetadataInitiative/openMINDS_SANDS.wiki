@@ -99,10 +99,10 @@ Back to [OVERVIEW](#overview).
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/coordinateSpace"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
 | `alias` | string (free text) | 1 - 1 |
-| `axes` | object (type: `https://schema.ebrains.eu/sands/Axes`) | 1 - 1 |
-| `defaultImages` | object (type: `https://schema.ebrains.eu/sands/Image`) | 0 - n |
+| `axes` | object (type: `https://openminds.ebrains.eu/sands/äxes`) | 1 - 1 |
+| `defaultImages` | object (type: `https://openminds.ebrains.eu/sands/image`) | 0 - n |
 | `fullName` | string (free text) | 1 - 1 |
-| `relatedOntology` | string (pattern: URI) | 0 - 1 |
+| `relatedOntology` | string (pattern: IRI) | 0 - 1 |
 | `releaseDate` | string (pattern: date) | 1 - 1 |
 | `versionIdentifier` | string (free text) | 1 - 1 |
 
