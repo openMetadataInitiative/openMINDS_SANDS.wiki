@@ -21,9 +21,8 @@
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/anatomicalEntity"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
 | `nameOfLocation` | string (free text) | 1 - 1 |
-| `parentStructure` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 0 - 1 |
-| `relatedOntology` | string (uri) | 0 - 1 |
-| `source` | object (type: `https://schema.ebrains.eu/Terminology`) | 0 - 1 |
+| `parentStructure` | object (type: `https://openminds.ebrains.eu/sands/anatomicalEntity`) | 0 - 1 |
+| `relatedOntology` | string (iri) | 0 - 1 |
 
 For more details have a look at the raw [anatomicalEntity.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/anatomicalEntity.schema.json).  
 Back to [OVERVIEW](#overview).
