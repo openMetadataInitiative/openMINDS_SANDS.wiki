@@ -78,15 +78,15 @@ Back to [OVERVIEW](#overview).
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/brainAtlasVersion"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
 | `alias` | string (free text) | 1 - 1 |
-| `alternativeVersionOf` | object (type: `https://schema.ebrains.eu/sands/BrainAtlasVersion`) | 0 - n | 
-| `annotationSet` | object (type: `https://schema.ebrains.eu/sands/Annotation`) | 1 - n | 
-| `coordinateSpace` | object (type: `https://schema.ebrains.eu/sands/CoordinateSpace`) | 1 - 1 |
+| `alternativeVersionOf` | object (type: `https://openminds.ebrains.eu/sands/brainAtlasVersion`) | 0 - n | 
+| `annotationSet` | object (type: `https://openminds.ebrains.eu/sands/annotation`) | 1 - n | 
+| `coordinateSpace` | object (type: `https://openminds.ebrains.eu/sands/coordinateSpace`) | 1 - 1 |
 | `fullName` | string (free text) | 1 - 1 |
-| `newVersionOf` | object (type: `https://schema.ebrains.eu/sands/BrainAtlasVersion`) | 0 - n | 
-| `referenceDataset` | object (type: `https://schema.ebrains.eu/openminds/DatasetVersion\|https://schema.ebrains.eu/minds/Dataset`) | 0 - 1 |
-| `relatedOntology` | string (pattern: URI) | 0 - 1 |
+| `newVersionOf` | object (type: `https://openminds.ebrains.eu/sands/brainAtlasVersion`) | 0 - 1 | 
+| `referenceDataset` | object (type: `https://openminds.ebrains.eu/core/datasetVersion\|https://schema.hbp/minds/Dataset`) | 0 - 1 |
+| `relatedOntology` | string (pattern: IRI) | 0 - 1 |
 | `releaseDate` | string (pattern: date) | 1 - 1 |
-| `terminology` | object (type: `https://schema.ebrains.eu/sands/Terminology`) | 1 - 1 | 
+| `terminology` | object (type: `https://openminds.ebrains.eu/sands/atlasTerminology`) | 1 - 1 | 
 | `versionIdentifier` | string (free text) | 1 - 1 |  
 | `versionInnovation` | string (free text) | 1 - 1 |  
 
