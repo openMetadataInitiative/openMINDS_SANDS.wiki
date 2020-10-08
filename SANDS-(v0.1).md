@@ -55,7 +55,7 @@ Back to [OVERVIEW](#overview).
 | `fullName` | string (free text) | 1 - 1 |
 | `relatedOntology` | string (IRI) | 0 - 1 | 
 
-For more details have a look at the raw [terminology.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/terminology.schema.json).  
+For more details have a look at the raw [atlasTerminology.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/atlasTerminology.schema.json).  
 Back to [OVERVIEW](#overview).
 
 ### $id: https\://schema.ebrains.eu/sands/core/brainAtlas.schema.json <a name="brainAtlas"></a>
@@ -66,8 +66,8 @@ Back to [OVERVIEW](#overview).
 | `alias` | string (free text) | 1 - 1 |
 | `description` | string (free text) | 1 - 1 |
 | `fullName` | string (free text) | 1 - 1 |
-| `hasVersions` | object (type: `https://schema.ebrains.eu/sands/BrainAtlasVersion`) | 1 - n | 
-| `referenceProject` | object (type: `https://schema.ebrains.eu/openminds/Project\|https://schema.ebrains.eu/minds/Project`) | 0 - 1 |
+| `hasVersions` | object (type: `https://openminds.ebrains.eu/sands/brainAtlasVersion`) | 1 - n | 
+| `referenceProject` | object (type: `https://openminds.ebrains.eu/core/project\|https://schema.hbp/minds/Placomponent`) | 0 - 1 |
 
 For more details have a look at the raw [brainAtlas.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/brainAtlas.schema.json).  
 Back to [OVERVIEW](#overview).
