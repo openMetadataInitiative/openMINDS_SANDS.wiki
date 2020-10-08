@@ -2,13 +2,13 @@
 
 | SANDS/CORE | SANDS/ELEMENTS | SANDS/OPTIONS |
 |:-----------|:---------------|:--------------|
-| [anatomicalEntity.schema.json](#anatomicalEntity) | [coordinates.schema.json](#coordinates) | [axes.schema.json](#axes) |
+| [anatomicalEntity.schema.json](#anatomicalEntity) | [coordinatePoint.schema.json](#coordinatePoint) | [axes.schema.json](#axes) |
 | [annotation.schema.json](#annotation) | [electrode.schema.json](#electrode) | [indexingParameters.schema.json](#indexingParameters) |  
 | [brainAtlas.schema.json](#brainAtlas) | [electrodeArray.schema.json](#electrodeArray) |  |
 | [brainAtlasVersion.schema.json](#brainAtlasVersion) | [electrodeContact.schema.json](#electrodeContact) |  |
 | [coordinateSpace.schema.json](#coordinateSpace) | [image.schema.json](#image) |  |
 | [entityToEntity.schema.json](#entityToEntity) |  |  |
-| [terminology.schema.json](#terminology) |  |  |
+| [atlasTerminology.schema.json](#atlasTerminology) |  |  |
 | [visualizationParameters.schema.json](#visualizationParameters) |  |  |
 
 ***
