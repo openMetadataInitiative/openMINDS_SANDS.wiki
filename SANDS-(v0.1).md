@@ -4,11 +4,11 @@
 |:-----------|:---------------|:--------------|
 | [anatomicalEntity.schema.json](#anatomicalEntity) | [coordinatePoint.schema.json](#coordinatePoint) | [axes.schema.json](#axes) |
 | [annotation.schema.json](#annotation) | [electrode.schema.json](#electrode) | [indexingParameters.schema.json](#indexingParameters) |  
-| [brainAtlas.schema.json](#brainAtlas) | [electrodeArray.schema.json](#electrodeArray) |  |
-| [brainAtlasVersion.schema.json](#brainAtlasVersion) | [electrodeContact.schema.json](#electrodeContact) |  |
-| [coordinateSpace.schema.json](#coordinateSpace) | [image.schema.json](#image) |  |
+| [atlasTerminology.schema.json](#atlasTerminology) | [electrodeArray.schema.json](#electrodeArray) |  |
+| [brainAtlas.schema.json](#brainAtlas) | [electrodeContact.schema.json](#electrodeContact) |  |
+| [brainAtlasVersion.schema.json](#brainAtlasVersion) | [image.schema.json](#image) |  |
+| [coordinateSpace.schema.json](#coordinateSpace) |  |  |
 | [entityToEntity.schema.json](#entityToEntity) |  |  |
-| [atlasTerminology.schema.json](#atlasTerminology) |  |  |
 | [visualizationParameters.schema.json](#visualizationParameters) |  |  |
 
 ***
@@ -22,7 +22,7 @@
 | `@id` | string (free text) | 1 - 1 |
 | `nameOfLocation` | string (free text) | 1 - 1 |
 | `parentStructure` | object (type: `https://openminds.ebrains.eu/sands/anatomicalEntity`) | 0 - 1 |
-| `relatedOntology` | string (iri) | 0 - 1 |
+| `relatedOntology` | string (IRI) | 0 - 1 |
 
 For more details have a look at the raw [anatomicalEntity.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/anatomicalEntity.schema.json).  
 Back to [OVERVIEW](#overview).
@@ -42,6 +42,20 @@ Back to [OVERVIEW](#overview).
 | `visualizedIn` | object (type: `https://openminds.ebrains.eu/sands/visualizationParameters`) | 1 - 1 |
 
 For more details have a look at the raw [annotation.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/annotation.schema.json).  
+Back to [OVERVIEW](#overview).
+
+### $id: https\://schema.ebrains.eu/sands/core/atlasTerminology.schema.json <a name="atlasTerminology"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `@type` | string (constant: `"https://openminds.ebrains.eu/sands/atlasTerminology"`) | 1 - 1 |
+| `@id` | string (free text) | 1 - 1 |
+| `alias` | string (free text) | 1 - 1 |
+| `anatomicalEntities` | object (type: `https://openminds.ebrains.eu/sands/anatomicalEntity`) | 1 - n |
+| `definedIn` | object (type: `https://openminds.ebrains.eu/core/fileInstance \| https://schema.hbp/cscs/File`) | 0 - n |
+| `fullName` | string (free text) | 1 - 1 |
+| `relatedOntology` | string (IRI) | 0 - 1 | 
+
+For more details have a look at the raw [terminology.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/terminology.schema.json).  
 Back to [OVERVIEW](#overview).
 
 ### $id: https\://schema.ebrains.eu/sands/core/brainAtlas.schema.json <a name="brainAtlas"></a>
@@ -107,23 +121,6 @@ Back to [OVERVIEW](#overview).
 | `percentalOverlap` | integer (0-100) | 0 - 1 |
 
 For more details have a look at the raw [entityToEntity.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/entityToEntity.schema.json).  
-Back to [OVERVIEW](#overview).
-
-### $id: https\://schema.ebrains.eu/sands/core/atlasTerminology.schema.json <a name="atlasTerminology"></a>
-| property | expects | count |
-| :--- | :--- | :--- |
-| `@type` | string (constant: `"https://openminds.ebrains.eu/sands/atlasTerminology"`) | 1 - 1 |
-| `@id` | string (free text) | 1 - 1 |
-| `alias` | string (free text) | 1 - 1 |
-| `anatomicalEntities` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - n |
-| `definedIn` | object (type: `https://schema.ebrains.eu/openminds/FileInstance \| https://schema.hbp/cscs/File`) | 0 - n |
-| `fullName` | string (free text) | 1 - 1 |
-| `relatedOntology` | string (URI) | 0 - 1 | 
-| `releaseDate` | string (pattern: date) | 1 - 1 |
-| `versionIdentifier` | string (free text) | 1 - 1 |
-| `versionInnovation` | string (free text) | 1 - 1 |  
-
-For more details have a look at the raw [terminology.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/terminology.schema.json).  
 Back to [OVERVIEW](#overview).
 
 ### $id: https\://schema.ebrains.eu/sands/core/visualizationParameters.schema.json <a name="visualizationParameters"></a>
