@@ -208,11 +208,9 @@ Back to [OVERVIEW](#overview).
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/axes"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
-| `origin` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
-| `units` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
-| `directions` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
-| `anatomicalLables` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
-| `indexingParameters` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
+| `anatomicalOrientation` | object (type: `https://openminds.ebrains.eu/controlledTerm`) | 1 - 1 |
+| `origin` | array (3; number) | 1 - 1 |
+| `unit` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 1 |
 
 For more details have a look at the raw [axes.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/options/axes.schema.json).  
 Back to [OVERVIEW](#overview).
