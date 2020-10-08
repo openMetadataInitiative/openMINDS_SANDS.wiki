@@ -114,11 +114,11 @@ Back to [OVERVIEW](#overview).
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/entityToEntity"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
-| `anatomicalEntityObject` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - 1 |
-| `anatomicalEntitySubject` | object (type: `https://schema.ebrains.eu/sands/AnatomicalEntity`) | 1 - 1 |
-| `confidence` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
-| `relationType` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 | 
+| `anatomicalEntityObject` | object (type: `https://openminds.ebrains.eu/sands/anatomicalEntity`) | 1 - 1 |
+| `anatomicalEntitySubject` | object (type: `https://openminds.ebrains.eu/sands/anatomicalEntity`) | 1 - 1 |
+| `confidence` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 1 |
 | `percentalOverlap` | integer (0-100) | 0 - 1 |
+| `relationType` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 1 | 
 
 For more details have a look at the raw [entityToEntity.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/entityToEntity.schema.json).  
 Back to [OVERVIEW](#overview).
