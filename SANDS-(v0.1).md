@@ -193,8 +193,8 @@ Back to [OVERVIEW](#overview).
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/image"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
 | `coordinateSpace` | object (type: `https://openminds.ebrains.eu/sands/coordinateSpace`) | 1 - 1 |
-| `definedIn` | object (type: `https://openminds.ebrains.eu/core/fileInstance \| https://schema.hbp/cscs/File`) | 0 - 1 |
-| `indexingParameters` | object (type: `https://openminds.ebrains.eu/sands/indexingParameters`) 0 - 1 | 
+| `definedIn` | object (type: `https://openminds.ebrains.eu/core/fileInstance \| https://schema.hbp/cscs/File`) | 1 - 1 |
+| `indexingParameters` | object (type: `https://openminds.ebrains.eu/sands/indexingParameters`) | 0 - 1 | 
 
 For more details have a look at the raw [image.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/elements/image.schema.json).  
 Back to [OVERVIEW](#overview).
