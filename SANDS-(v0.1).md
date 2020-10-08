@@ -220,10 +220,10 @@ Back to [OVERVIEW](#overview).
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/indexingParameters"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
-| `units` | object (type: `https://schema.ebrains.eu/controlledterm`) | 1 - 1 |
-| `axesMin` | array (3; number) | 1 - 1 |
 | `axesMax` | array (3; number) | 1 - 1 |
+| `axesMin` | array (3; number) | 1 - 1 |
 | `steps` | array (3; number) | 1 - 1 |
+| `unit` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 1 |
 
 For more details have a look at the raw [indexingParameters.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/options/indexingParameters.schema.json).  
 Back to [OVERVIEW](#overview).
