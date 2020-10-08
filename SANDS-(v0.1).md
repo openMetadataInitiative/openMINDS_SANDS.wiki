@@ -146,7 +146,7 @@ Back to [OVERVIEW](#overview).
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/coordinatePoint"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
 | `coordinates` | array (3; number) | 1 - 1 |
-| `coordinateSpace` | object (type: `https://schema.ebrains.eu/sands/CoordinateSpace`) | 1 - 1 |
+| `coordinateSpace` | object (type: `https://openminds.ebrains.eu/sands/coordinateSpace`) | 1 - 1 |
 
 For more details have a look at the raw [coordinatePoint.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/elements/coordinatePoint.schema.json).  
 Back to [OVERVIEW](#overview).
@@ -156,8 +156,8 @@ Back to [OVERVIEW](#overview).
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/electrode"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
+| `electrodeContacts` | object (type: `https://openminds.ebrains.eu/sands/electrodeContact`) | 1 - n |
 | `identifier` | string (free text) | 1 - 1 |
-| `electrodeContacts` | object (type: `https://schema.ebrains.eu/sands/ElectrodeContact`) | 1 - n |
 
 For more details have a look at the raw [electrode.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/elements/electrode.schema.json).  
 Back to [OVERVIEW](#overview).
@@ -167,8 +167,8 @@ Back to [OVERVIEW](#overview).
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/electrodeArray"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
+| `electrodes` | object (type: `https://openminds.ebrains.eu/sands/electrode`) | 2 - n |
 | `identifier` | string (free text) | 1 - 1 |
-| `electrodes` | object (type: `https://schema.ebrains.eu/sands/Electrode`) | 2 - n |
 
 For more details have a look at the raw [electrodeArray.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/elements/electrodeArray.schema.json).  
 Back to [OVERVIEW](#overview).
