@@ -128,8 +128,8 @@ Back to [OVERVIEW](#overview).
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/visualizationParameters"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
-| `bestViewPoint` | object (type: `https://schema.ebrains.eu/sands/coordinate`) | 1 - 1 |
-| `definedIn` | object (type: `https://schema.ebrains.eu/sands/Image`) | 1 - 1 |
+| `bestViewPoint` | object (type: `https://openminds.ebrains.eu/sands/coordinatePoint`) | 1 - 1 |
+| `definedIn` | object (type: `https://openminds.ebrains.eu/sands/image`) | 1 - 1 |
 | `displayColor` | array (3; integer (0-255)) | 0 - 1 |
 | `internalFileIdentifier` | string (free text) | 1 - 1 |
 
