@@ -178,11 +178,11 @@ Back to [OVERVIEW](#overview).
 | :--- | :--- | :--- |
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/electrodeContact"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
+| `coordinatePoint` | object (type: `https://openminds.ebrains.eu/sands/coordinatePoint`) | 1 - 1 |
+| `definedIn` | object (type: `https://openminds.ebrains.eu/core/fileInstance \| https://schema.hbp/cscs/File`) | 0 - n |
 | `identifier` | string (free text) | 1 - 1 |
-| `coordinate` | object (type: `https://schema.ebrains.eu/sands/Coordinate`) | 1 - 1 |
-| `definedIn` | object (type: `https://schema.ebrains.eu/openminds/FileInstance \| https://schema.hbp/cscs/File`) | 0 - n |
-| `relatedRecordings` | object (type: `https://schema.ebrains.eu/openminds/FileInstance \| https://schema.hbp/cscs/File`) | 0 - n |
-| `relatedStimulations` | object (type: `https://schema.ebrains.eu/openminds/FileInstance \| https://schema.hbp/cscs/File`) | 0 - n |
+| `relatedRecordings` | object (type: `https://openminds.ebrains.eu/core/fileInstance \| https://schema.hbp/cscs/File`) | 0 - n |
+| `relatedStimulations` | object (type: `https://openminds.ebrains.eu/core/fileInstance \| https://schema.hbp/cscs/File`) | 0 - n |
 
 For more details have a look at the raw [electrodeContact.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/elements/electrodeContact.schema.json).  
 Back to [OVERVIEW](#overview).
