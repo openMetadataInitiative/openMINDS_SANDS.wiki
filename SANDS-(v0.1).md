@@ -196,7 +196,6 @@ Back to [OVERVIEW](#overview).
 | `@id` | string (free text) | 1 - 1 |
 | `coordinateSpace` | object (type: `https://openminds.ebrains.eu/sands/coordinateSpace`) | 1 - 1 |
 | `definedIn` | object (type: `https://openminds.ebrains.eu/core/fileInstance \| https://schema.hbp/cscs/File`) | 1 - 1 |
-| `indexingParameters` | object (type: `https://openminds.ebrains.eu/sands/indexingParameters`) | 0 - 1 | 
 | `unit` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 1 |
 | `voxelSize` | array (3; number) | 1 - 1 |
 
