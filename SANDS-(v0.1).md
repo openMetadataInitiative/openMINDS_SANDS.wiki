@@ -1,15 +1,15 @@
 # OVERVIEW <a name="overview"></a>	
 
-| SANDS/CORE | SANDS/ELEMENTS | SANDS/OPTIONS |
-|:-----------|:---------------|:--------------|
-| [anatomicalEntity.schema.json](#anatomicalEntity) | [coordinatePoint.schema.json](#coordinatePoint) | [axes.schema.json](#axes) |
-| [annotation.schema.json](#annotation) | [electrode.schema.json](#electrode) | [indexingParameters.schema.json](#indexingParameters) |  
-| [atlasTerminology.schema.json](#atlasTerminology) | [electrodeArray.schema.json](#electrodeArray) |  |
-| [brainAtlas.schema.json](#brainAtlas) | [electrodeContact.schema.json](#electrodeContact) |  |
-| [brainAtlasVersion.schema.json](#brainAtlasVersion) | [image.schema.json](#image) |  |
-| [coordinateSpace.schema.json](#coordinateSpace) |  |  |
-| [entityToEntity.schema.json](#entityToEntity) |  |  |
-| [visualizationParameters.schema.json](#visualizationParameters) |  |  |
+| SANDS/CORE | SANDS/ELEMENTS |
+|:-----------|:---------------|
+| [anatomicalEntity.schema.json](#anatomicalEntity) | [coordinatePoint.schema.json](#coordinatePoint) |
+| [annotation.schema.json](#annotation) | [electrode.schema.json](#electrode) |  
+| [atlasTerminology.schema.json](#atlasTerminology) | [electrodeArray.schema.json](#electrodeArray) |
+| [brainAtlas.schema.json](#brainAtlas) | [electrodeContact.schema.json](#electrodeContact) |
+| [brainAtlasVersion.schema.json](#brainAtlasVersion) | [image.schema.json](#image) |
+| [coordinateSpace.schema.json](#coordinateSpace) |  |
+| [entityToEntity.schema.json](#entityToEntity) |  |
+| [visualizationParameters.schema.json](#visualizationParameters) |  |
 
 ***
 
@@ -99,11 +99,13 @@ Back to [OVERVIEW](#overview).
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/coordinateSpace"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
 | `alias` | string (free text) | 1 - 1 |
-| `axes` | object (type: `https://openminds.ebrains.eu/sands/axes`) | 1 - 1 |
+| `anatomicalOrientation` | object (type: `https://openminds.ebrains.eu/controlledTerm`) | 1 - 1 |
 | `defaultImages` | object (type: `https://openminds.ebrains.eu/sands/image`) | 0 - n |
 | `fullName` | string (free text) | 1 - 1 |
+| `origin` | array (3; number) | 1 - 1 |
 | `relatedOntology` | string (pattern: IRI) | 0 - 1 |
 | `releaseDate` | string (pattern: date) | 1 - 1 |
+| `unit` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 1 |
 | `versionIdentifier` | string (free text) | 1 - 1 |
 
 For more details have a look at the raw [coordinateSpace.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/coordinateSpace.schema.json).  
@@ -195,35 +197,8 @@ Back to [OVERVIEW](#overview).
 | `coordinateSpace` | object (type: `https://openminds.ebrains.eu/sands/coordinateSpace`) | 1 - 1 |
 | `definedIn` | object (type: `https://openminds.ebrains.eu/core/fileInstance \| https://schema.hbp/cscs/File`) | 1 - 1 |
 | `indexingParameters` | object (type: `https://openminds.ebrains.eu/sands/indexingParameters`) | 0 - 1 | 
+| `unit` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 1 |
+| `voxelSize` | array (3; number) | 1 - 1 |
 
 For more details have a look at the raw [image.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/elements/image.schema.json).  
-Back to [OVERVIEW](#overview).
-
-***
-
-## SANDS/OPTIONS
-
-### $id: https\://schema.ebrains.eu/sands/core/axes.schema.json <a name="axes"></a>
-| property | expects | count |
-| :--- | :--- | :--- |
-| `@type` | string (constant: `"https://openminds.ebrains.eu/sands/axes"`) | 1 - 1 |
-| `@id` | string (free text) | 1 - 1 |
-| `anatomicalOrientation` | object (type: `https://openminds.ebrains.eu/controlledTerm`) | 1 - 1 |
-| `origin` | array (3; number) | 1 - 1 |
-| `unit` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 1 |
-
-For more details have a look at the raw [axes.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/options/axes.schema.json).  
-Back to [OVERVIEW](#overview).
-
-### $id: https\://schema.ebrains.eu/sands/core/indexingParameters.schema.json <a name="indexingParameters"></a>
-| property | expects | count |
-| :--- | :--- | :--- |
-| `@type` | string (constant: `"https://openminds.ebrains.eu/sands/indexingParameters"`) | 1 - 1 |
-| `@id` | string (free text) | 1 - 1 |
-| `axesMax` | array (3; number) | 1 - 1 |
-| `axesMin` | array (3; number) | 1 - 1 |
-| `steps` | array (3; number) | 1 - 1 |
-| `unit` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 1 |
-
-For more details have a look at the raw [indexingParameters.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/options/indexingParameters.schema.json).  
 Back to [OVERVIEW](#overview).
