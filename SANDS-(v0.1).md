@@ -34,9 +34,9 @@ Back to [OVERVIEW](#overview).
 | `@id` | string (free text) | 1 - 1 |
 | `alias` | string (free text) | 0 - 1 | 
 | `criteria` | object (type: `https://openminds.ebrains.eu/core/protocol\|protocolExecution`) | 0 - 1 |
-| `criteriaType` | object (type: `https://openminds.ebrains.eu/controlledTerm`) | 1 - 1 |
+| `criteriaType` | object (type: `https://openminds.ebrains.eu/core/controlledTerm`) | 1 - 1 |
 | `inspiredBy` | object (type: `https://openminds.ebrains.eu/sands/image`) | 0 - n |
-| `laterality` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 2 |
+| `laterality` | object (type: `https://schema.ebrains.eu/core/controlledTerm`) | 1 - 2 |
 | `namingTerm` | object (type: `https://openminds.ebrains.eu/sands/anatomicalEntity`) | 1 - n |
 | `relatedAtlasTerm` | object (type: `https://openminds.ebrains.eu/sands/anatomicalEntity`) | 0 - n |
 | `visualizedIn` | object (type: `https://openminds.ebrains.eu/sands/visualizationParameters`) | 1 - 1 |
@@ -99,13 +99,13 @@ Back to [OVERVIEW](#overview).
 | `@type` | string (constant: `"https://openminds.ebrains.eu/sands/coordinateSpace"`) | 1 - 1 |
 | `@id` | string (free text) | 1 - 1 |
 | `alias` | string (free text) | 1 - 1 |
-| `anatomicalOrientation` | object (type: `https://openminds.ebrains.eu/controlledTerm`) | 1 - 1 |
+| `anatomicalOrientation` | object (type: `https://openminds.ebrains.eu/core/controlledTerm`) | 1 - 1 |
 | `defaultImages` | object (type: `https://openminds.ebrains.eu/sands/image`) | 0 - n |
 | `fullName` | string (free text) | 1 - 1 |
 | `origin` | array (3; number) | 1 - 1 |
 | `relatedOntology` | string (pattern: IRI) | 0 - 1 |
 | `releaseDate` | string (pattern: date) | 1 - 1 |
-| `unit` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 1 |
+| `unit` | object (type: `https://schema.ebrains.eu/core/controlledTerm`) | 1 - 1 |
 | `versionIdentifier` | string (free text) | 1 - 1 |
 
 For more details have a look at the raw [coordinateSpace.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/coordinateSpace.schema.json).  
@@ -118,9 +118,9 @@ Back to [OVERVIEW](#overview).
 | `@id` | string (free text) | 1 - 1 |
 | `anatomicalEntityObject` | object (type: `https://openminds.ebrains.eu/sands/anatomicalEntity`) | 1 - 1 |
 | `anatomicalEntitySubject` | object (type: `https://openminds.ebrains.eu/sands/anatomicalEntity`) | 1 - 1 |
-| `confidence` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 1 |
+| `confidence` | object (type: `https://schema.ebrains.eu/core/controlledTerm`) | 1 - 1 |
 | `percentalOverlap` | integer (0-100) | 0 - 1 |
-| `relationType` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 1 | 
+| `relationType` | object (type: `https://schema.ebrains.eu/core/controlledTerm`) | 1 - 1 | 
 
 For more details have a look at the raw [entityToEntity.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/core/entityToEntity.schema.json).  
 Back to [OVERVIEW](#overview).
@@ -196,7 +196,7 @@ Back to [OVERVIEW](#overview).
 | `@id` | string (free text) | 1 - 1 |
 | `coordinateSpace` | object (type: `https://openminds.ebrains.eu/sands/coordinateSpace`) | 1 - 1 |
 | `definedIn` | object (type: `https://openminds.ebrains.eu/core/fileInstance \| https://schema.hbp/cscs/File`) | 1 - 1 |
-| `unit` | object (type: `https://schema.ebrains.eu/controlledTerm`) | 1 - 1 |
+| `unit` | object (type: `https://schema.ebrains.eu/core/controlledTerm`) | 1 - 1 |
 | `voxelSize` | array (3; number) | 1 - 1 |
 
 For more details have a look at the raw [image.schema.json](https://raw.githubusercontent.com/HumanBrainProject/SANDS/master/v0.1/elements/image.schema.json).  
