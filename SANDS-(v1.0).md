@@ -24,10 +24,10 @@ Back to [OVERVIEW](#overview).
 ### https\://openminds.ebrains.eu/sands/anatomicalEntityRelation.schema.tpl.json <a name="anatomicalEntityRelation"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `confidence` | object (type: `https://openminds.ebrains.eu/controlledTerm/Confidence`) | 1 - 1 |
+| `confidence` | object (type: `https://openminds.ebrains.eu/controlledTerms/Confidence`) | 1 - 1 |
 | `inRelationTo` | object (type: `https://openminds.ebrains.eu/sands/AnatomicalEntity`) | 1 - 1 |
 | `percentalOverlap` | object (type:` https://openminds.ebrains.eu/core/QuantitativeValue\|QuantitativeValueRange`| 0 - 1 |
-| ` semanticRelation ` | object (type: `https://openminds.ebrains.eu/controlledTerm/SemanticRelation`) | 1 - 1 | 
+| ` semanticRelation ` | object (type: `https://openminds.ebrains.eu/controlledTerms/SemanticRelation`) | 1 - 1 | 
 
 For more details have a look at the raw [anatomicalEntityRelation.schema.tpl.json]( https://raw.githubusercontent.com/HumanBrainProject/openMINDS_SANDS/master/v1.0/anatomicalEntityRelation.schema.tpl.json).  
 Back to [OVERVIEW](#overview).
@@ -39,11 +39,11 @@ Back to [OVERVIEW](#overview).
 | :--- | :--- | :--- |
 | `bestViewPoint` | object (type: ` https://openminds.ebrains.eu/sands/CoordinatePoint`)  | 1 – 1 |
 | `criteria` | object (type: `https://openminds.ebrains.eu/core/ProtocolExecution`) | 0 - 1 |
-| `criteriaQualityType` | object (type: `https://openminds.ebrains.eu/controlledTerm/CriteriaQualityType`) | 1 - 1 |
+| `criteriaQualityType` | object (type: `https://openminds.ebrains.eu/controlledTerms/CriteriaQualityType`) | 1 - 1 |
 | `displayColor` | array (3; integer (0-255)) | 0 - 1 |
 | `inspiredBy` | object (type: `https://openminds.ebrains.eu/sands/Image`) | 0 - n |
 | `internalIdentifier` | string (free text) | 1 – 1 |
-| `laterality` | object (type: `https://openminds.ebrains.eu/controlledTerm/Laterality`) | 1 - 2 |
+| `laterality` | object (type: `https://openminds.ebrains.eu/controlledTerms/Laterality`) | 1 - 2 |
 | `namingTerm` | object (type: `https://openminds.ebrains.eu/sands/AnatomicalEntity`) | 1 - n |
 | `relatedAtlasTerm` | object (type: `https://openminds.ebrains.eu/sands/AnatomicalEntity`) | 0 - n |
 | `visualizedIn` | object (type: `https://openminds.ebrains.eu/sands/Image`) | 1 - 1 |
@@ -104,10 +104,10 @@ Back to [OVERVIEW](#overview).
 ### https\://openminds.ebrains.eu/sands/coordinateSpace.schema.tpl.json <a name="coordinateSpace"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `anatomicalAxesOrientation` | object (type: `https://openminds.ebrains.eu/controlledTerm/AnatomicalAxesOrientation`) | 1 - 1 |
+| `anatomicalAxesOrientation` | object (type: `https://openminds.ebrains.eu/controlledTerms/AnatomicalAxesOrientation`) | 1 - 1 |
 | `defaultImages` | object (type: `https://openminds.ebrains.eu/sands/Image`) | 0 - n |
 | `fullName` | string (free text) | 1 - 1 |
-| `nativeUnit` | object (type: `https://schema.ebrains.eu/controlledTerm/UnitOfMeasurement`) | 1 - 1 |
+| `nativeUnit` | object (type: `https://schema.ebrains.eu/controlledTerms/UnitOfMeasurement`) | 1 - 1 |
 | `ontologyIdentifier` | string (pattern: IRI) | 0 - 1 |
 | `origin` | object (type: `https://openminds.ebrains.eu/core/QuantitativeValue`  | 2 – 3 |
 | `releaseDate` | string (pattern: date) | 1 - 1 |
