@@ -14,7 +14,7 @@
 | property | expects | count |
 | :--- | :--- | :--- |
 | `nameOfLocation` | string (free text) | 1 - 1 |
-| `ontologyIdentifier` | string (IRI) | 0 - 1 |
+| `ontologyIdentifier` | string (pattern: IRI) | 0 - 1 |
 | `otherAnatomicalRelations` | object (type: ` https://openminds.ebrains.eu/sands/AnatomicalEntityRelation` | 0 – n | 
 | `parentStructure` | object (type: `https://openminds.ebrains.eu/sands/AnatomicalEntity`) | 0 - 1 |
 
@@ -57,7 +57,7 @@ Back to [OVERVIEW](#overview).
 | `anatomicalEntities` | object (type: `https://openminds.ebrains.eu/sands/AnatomicalEntity`) | 1 - n |
 | `definedIn` | object (type: `https://openminds.ebrains.eu/core/FileInstance`) | 0 - n |
 | `fullName` | string (free text) | 1 - 1 |
-| `ontologyIdentifier` | string (IRI) | 0 - 1 | 
+| `ontologyIdentifier` | string (pattern: IRI) | 0 - 1 | 
 | `shortName` | string (free text) | 1 - 1 |
 
 For more details have a look at the raw [atlasTerminology.schema.tpl.json]( https://raw.githubusercontent.com/HumanBrainProject/openMINDS_SANDS/master/v1.0/atlasTerminology.schema.tpl.json).  
@@ -82,8 +82,8 @@ Back to [OVERVIEW](#overview).
 | `coordinateSpace` | object (type: `https://openminds.ebrains.eu/sands/CoordinateSpace`) | 1 - 1 |
 | `fullName` | string (free text) | 1 - 1 |
 | `newVersionOf` | object (type: `https://openminds.ebrains.eu/sands/BrainAtlasVersion`) | 0 - 1 | 
-| `ontologyIdentifier` | string (IRI) | 0 - 1 |
-| `releaseDate` | string (date) | 1 - 1 |
+| `ontologyIdentifier` | string (pattern: IRI) | 0 - 1 |
+| `releaseDate` | string (pattern: date) | 1 - 1 |
 | `shortName` | string (free text) | 1 - 1 |
 | `terminology` | object (type: `https://openminds.ebrains.eu/sands/AtlasTerminology`) | 1 - 1 | 
 | `versionIdentifier` | string (free text) | 1 - 1 |  
@@ -108,9 +108,9 @@ Back to [OVERVIEW](#overview).
 | `defaultImages` | object (type: `https://openminds.ebrains.eu/sands/Image`) | 0 - n |
 | `fullName` | string (free text) | 1 - 1 |
 | `nativeUnit` | object (type: `https://schema.ebrains.eu/controlledTerm/UnitOfMeasurement`) | 1 - 1 |
-| `ontologyIdentifier` | string (IRI) | 0 - 1 |
+| `ontologyIdentifier` | string (pattern: IRI) | 0 - 1 |
 | `origin` | object (type: `https://openminds.ebrains.eu/core/QuantitativeValue`  | 2 – 3 |
-| `releaseDate` | string (date) | 1 - 1 |
+| `releaseDate` | string (pattern: date) | 1 - 1 |
 | `shortName` | string (free text) | 1 - 1 |
 | `versionIdentifier` | string (free text) | 1 - 1 |
 
