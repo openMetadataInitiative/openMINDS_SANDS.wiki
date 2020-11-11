@@ -26,7 +26,7 @@ Back to [OVERVIEW](#overview).
 | :--- | :--- | :--- |
 | `confidence` | object (type: `https://openminds.ebrains.eu/controlledTerms/Confidence`) | 1 - 1 |
 | `inRelationTo` | object (type: `https://openminds.ebrains.eu/sands/AnatomicalEntity`) | 1 - 1 |
-| `percentalOverlap` | object (type:` https://openminds.ebrains.eu/core/QuantitativeValue\|QuantitativeValueRange`| 0 - 1 |
+| `percentalOverlap` | object (type:` https://openminds.ebrains.eu/core/QuantitativeValue\|QuantitativeValueRange`)| 0 - 1 |
 | ` semanticRelation ` | object (type: `https://openminds.ebrains.eu/controlledTerms/SemanticRelation`) | 1 - 1 | 
 
 For more details have a look at the raw [anatomicalEntityRelation.schema.tpl.json]( https://raw.githubusercontent.com/HumanBrainProject/openMINDS_SANDS/master/v1.0/anatomicalEntityRelation.schema.tpl.json).  
@@ -95,7 +95,7 @@ Back to [OVERVIEW](#overview).
 ### https\://openminds.ebrains.eu/sands/coordinatePoint.schema.tpl.json <a name="coordinatePoint"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `coordinates` | object (type: `https://openminds.ebrains.eu/core/QuantitativeValue`  | 2 – 3 |
+| `coordinates` | object (type: `https://openminds.ebrains.eu/core/QuantitativeValue`) | 2 – 3 |
 | `coordinateSpace` | object (type: `https://openminds.ebrains.eu/sands/CoordinateSpace`) | 1 - 1 |
 
 For more details have a look at the raw [coordinatePoint.schema.tpl.json]( https://raw.githubusercontent.com/HumanBrainProject/openMINDS_SANDS/master/v1.0/coordinatePoint.schema.tpl.json).  
@@ -142,7 +142,7 @@ Back to [OVERVIEW](#overview).
 | `definedIn` | object (type: `https://openminds.ebrains.eu/core/FileInstance`) | 0 - n |
 | `internalIdentifier` | string (free text) | 1 - 1 |
 | `relatedRecordings` | object (type: `https://openminds.ebrains.eu/core/FileInstance`) | 0 - n |
-| `relatedStimulations` | object (type: `https://openminds.ebrains.eu/core/FileInstance `) | 0 - n |
+| `relatedStimulations` | object (type: `https://openminds.ebrains.eu/core/FileInstance`) | 0 - n |
 | `visualizedIn` | object (type: ` https://openminds.ebrains.eu/sands/Image `) | 0 - n |
 
 For more details have a look at the raw [electrodeContact.schema.tpl.json]( https://raw.githubusercontent.com/HumanBrainProject/openMINDS_SANDS/master/v1.0/electrodeContact.schema.tpl.json).  
