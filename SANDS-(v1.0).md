@@ -117,7 +117,7 @@ Back to [OVERVIEW](#overview).
 For more details have a look at the raw [coordinateSpace.schema.tpl.json]( https://raw.githubusercontent.com/HumanBrainProject/openMINDS_SANDS/master/v1.0/coordinateSpace.schema.tpl.json).  
 Back to [OVERVIEW](#overview).
 
-### https\://openminds.ebrains.eu/sands/core/electrode.schema.tpl.json <a name="electrode"></a>
+### https\://openminds.ebrains.eu/sands/electrode.schema.tpl.json <a name="electrode"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
 | `electrodeContacts` | object (type: `https://openminds.ebrains.eu/sands/ElectrodeContact`) | 1 - n |
