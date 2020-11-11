@@ -15,7 +15,7 @@
 | :--- | :--- | :--- |
 | `nameOfLocation` | string (free text) | 1 - 1 |
 | `ontologyIdentifier` | string (pattern: IRI) | 0 - 1 |
-| `otherAnatomicalRelations` | object (type: ` https://openminds.ebrains.eu/sands/AnatomicalEntityRelation` | 0 – n | 
+| `otherAnatomicalRelations` | object (type: `https://openminds.ebrains.eu/sands/AnatomicalEntityRelation`) | 0 – n | 
 | `parentStructure` | object (type: `https://openminds.ebrains.eu/sands/AnatomicalEntity`) | 0 - 1 |
 
 For more details have a look at the raw [anatomicalEntity.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_SANDS/master/v1.0/anatomicalEntity.schema.tpl.json).  
